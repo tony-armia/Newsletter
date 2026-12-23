@@ -1,0 +1,1442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Armia Express — 2026 Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Floating Browser Preview Toolbar (Automatically Hidden in Print / PDF) -->
+  <header class="preview-toolbar" aria-label="Newsletter preview controls">
+    <div class="toolbar-left">
+      <span class="toolbar-dot"></span>
+      <span class="toolbar-title">The Armia Express</span>
+      <span class="toolbar-meta">2026 Edition · A4 Portrait · 16 Pages</span>
+    </div>
+
+    <div class="toolbar-center">
+      <button type="button" class="tb-btn" id="prevPageBtn" title="Previous page">← Prev</button>
+      <span class="tb-page-readout" id="pageReadout">01 / 16</span>
+      <button type="button" class="tb-btn" id="nextPageBtn" title="Next page">Next →</button>
+      <button type="button" class="tb-btn active" id="singleViewBtn" style="margin-left:10px;">Single</button>
+      <button type="button" class="tb-btn" id="spreadViewBtn">Spread</button>
+    </div>
+
+    <div class="toolbar-right">
+      <button type="button" class="tb-btn tb-btn-primary" id="printBtn">Print / Export PDF</button>
+    </div>
+  </header>
+
+  <main class="magazine" id="magazine">
+
+    <!-- ================================================================
+         PAGE 01 — FRONT COVER
+         ================================================================ -->
+    <article class="page page-cover" id="page-01" aria-label="Page 1: Front Cover">
+      <div class="cover-accent-strip"></div>
+      <img
+        src="assets/events/onam-cover.jpg"
+        alt="Armia Systems team in traditional Kerala kasavu attire celebrating Onam with Mahabali outside Jyothirmaya, Infopark Phase 2, Kochi"
+        class="cover-photo"
+      />
+      <div class="cover-scrim-top"></div>
+      <div class="cover-scrim-bot"></div>
+
+      <div class="cover-content">
+        <div>
+          <div class="cover-topbar">
+            <span>2026 Edition · Q1–Q3 Highlights</span>
+            <img src="assets/brand/armia-logo-dark.png" alt="Armia Systems Pvt. Ltd." class="cover-brand-mark" />
+            <span>Kochi · Chicago · Singapore</span>
+          </div>
+
+          <div class="cover-masthead">
+            <p class="eyebrow">Corporate Culture &amp; People Journal</p>
+            <h1>
+              The Armia
+              <span class="thin-italic">Express</span>
+            </h1>
+          </div>
+        </div>
+
+        <footer class="cover-footer">
+          <div>
+            <p class="cover-feature-tag">Cover Feature · Cultural Edition</p>
+            <h2 class="cover-feature-title">Harvest, Heritage &amp; Kasavu at Jyothirmaya</h2>
+            <p class="cover-feature-sub">
+              Inside this edition: 21 quarterly best performers across Q1–Q3 2026,
+              festive gatherings, Women’s &amp; Men’s Day tributes, turf cricket nights,
+              and cybersecurity awareness across Armia’s Kochi headquarters.
+            </p>
+          </div>
+
+          <ul class="cover-teasers">
+            <li><span>Message from CTO Mahesh S</span><span class="ct-num">03</span></li>
+            <li><span>21 Best Performers · Q1–Q3</span><span class="ct-num">04</span></li>
+            <li><span>Onam &amp; Vishu Celebrations</span><span class="ct-num">08</span></li>
+            <li><span>Women’s &amp; Men’s Day</span><span class="ct-num">10</span></li>
+            <li><span>Cricket, Football &amp; Security</span><span class="ct-num">12</span></li>
+          </ul>
+        </footer>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 02 — TABLE OF CONTENTS
+         ================================================================ -->
+    <article class="page" id="page-02" aria-label="Page 2: Table of Contents">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Contents &amp; Masthead</div>
+        </div>
+
+        <div class="toc-layout">
+          <aside class="toc-sidebar">
+            <div>
+              <img src="assets/brand/armia-logo-light.png" alt="Armia Systems Pvt. Ltd." class="toc-logo" />
+              <dl class="toc-masthead-block">
+                <dt>Publisher</dt>
+                <dd>Armia Systems Pvt. Ltd.</dd>
+
+                <dt>Edition Scope</dt>
+                <dd>Q1–Q3 2026 Highlights<br />&amp; Culture Review</dd>
+
+                <dt>Headquarters</dt>
+                <dd>
+                  Third Floor, Jyothirmaya Bldg.<br />
+                  Infopark Phase 2, Kakkanad<br />
+                  Kochi, Kerala 682030, India
+                </dd>
+
+                <dt>Global Time Zones</dt>
+                <dd>Chicago · India · Singapore</dd>
+
+                <dt>Online</dt>
+                <dd>www.armia.com</dd>
+
+                <dt>On the Cover</dt>
+                <dd>Onam celebration portrait at Jyothirmaya, Infopark Phase 2, Kochi.</dd>
+              </dl>
+            </div>
+
+            <div class="toc-edition-badge">
+              Publication Format
+              <strong>2026 Edition</strong>
+              16 Pages · A4 Print &amp; Digital
+            </div>
+          </aside>
+
+          <section class="toc-main">
+            <p class="kicker">Inside This Issue</p>
+            <h2 class="headline-xl">Contents</h2>
+
+            <div class="toc-group">
+              <h3 class="toc-group-title">01 · Perspective</h3>
+              <ul class="toc-list">
+                <li class="toc-item">
+                  <span class="ti-num">03</span>
+                  <div>
+                    <div class="ti-title">Architects of What Comes Next</div>
+                    <div class="ti-desc">A leadership message from Mahesh S, Chief Technology Officer, on curiosity, resilience, and shared purpose.</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="toc-group">
+              <h3 class="toc-group-title">02 · Recognition</h3>
+              <ul class="toc-list">
+                <li class="toc-item">
+                  <span class="ti-num">04</span>
+                  <div>
+                    <div class="ti-title">Honoring Our Best — 2026 Index</div>
+                    <div class="ti-desc">An overview of 21 quarterly achievers across AlphaCloud, ExchangeFX, HR, and SupportPRO.</div>
+                  </div>
+                </li>
+                <li class="toc-item">
+                  <span class="ti-num">05</span>
+                  <div>
+                    <div class="ti-title">Quarter 01 Best Performers</div>
+                    <div class="ti-desc">Setting the pace with seven standout contributors across engineering, HR, and SupportPRO.</div>
+                  </div>
+                </li>
+                <li class="toc-item">
+                  <span class="ti-num">06</span>
+                  <div>
+                    <div class="ti-title">Quarter 02 Best Performers</div>
+                    <div class="ti-desc">Momentum and mastery spotlighting AlphaCloud, ExchangeFX, and Armia teams.</div>
+                  </div>
+                </li>
+                <li class="toc-item">
+                  <span class="ti-num">07</span>
+                  <div>
+                    <div class="ti-title">Quarter 03 Best Performers</div>
+                    <div class="ti-desc">Finishing strong with seven Q3 honorees, including SupportPRO achievers.</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="toc-group">
+              <h3 class="toc-group-title">03 · Culture &amp; Community</h3>
+              <ul class="toc-list">
+                <li class="toc-item">
+                  <span class="ti-num">08</span>
+                  <div>
+                    <div class="ti-title">Onam at Jyothirmaya</div>
+                    <div class="ti-desc">Harvest, heritage, and traditional kasavu attire outside our Kochi campus.</div>
+                  </div>
+                </li>
+                <li class="toc-item">
+                  <span class="ti-num">09</span>
+                  <div>
+                    <div class="ti-title">Vishu &amp; Moments Beyond the Desk</div>
+                    <div class="ti-desc">Traditional celebrations at the office paired with a personal milestone feature for Jithindas.</div>
+                  </div>
+                </li>
+                <li class="toc-item">
+                  <span class="ti-num">10</span>
+                  <div>
+                    <div class="ti-title">International Women’s Day</div>
+                    <div class="ti-desc">“She Leads. She Achieves. She Inspires.” — celebrating the Women of Armia.</div>
+                  </div>
+                </li>
+                <li class="toc-item">
+                  <span class="ti-num">11</span>
+                  <div>
+                    <div class="ti-title">International Men’s Day</div>
+                    <div class="ti-desc">Handmade gifts, real smiles, and workplace appreciation across our teams.</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="toc-group">
+              <h3 class="toc-group-title">04 · Active Life, Security &amp; Standards</h3>
+              <ul class="toc-list">
+                <li class="toc-item">
+                  <span class="ti-num">12</span>
+                  <div>
+                    <div class="ti-title">Sports, Football &amp; Office Gatherings</div>
+                    <div class="ti-desc">Turf cricket at Vathiyayath Sports Hub (p.12), jersey day &amp; wellness gatherings (p.13).</div>
+                  </div>
+                </li>
+                <li class="toc-item">
+                  <span class="ti-num">14</span>
+                  <div>
+                    <div class="ti-title">Security Starts With Every Click</div>
+                    <div class="ti-desc">Highlights from Armia’s in-office Cybersecurity Awareness session.</div>
+                  </div>
+                </li>
+                <li class="toc-item">
+                  <span class="ti-num">15</span>
+                  <div>
+                    <div class="ti-title">Certifications &amp; Our Footprint</div>
+                    <div class="ti-desc">ISO 9001:2015, ISO 27001:2013, Great Place to Work®, and edition recap.</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="toc-preview-strip">
+              <div class="toc-thumb"><img src="assets/events/onam-detail-center.jpg" alt="Onam preview" /></div>
+              <div class="toc-thumb"><img src="assets/events/womens-day-mosaic.png" alt="Women's Day mosaic preview" style="object-position:center top;background:#FCF7F5;" /></div>
+              <div class="toc-thumb"><img src="assets/events/cricket-team.jpg" alt="Cricket team preview" /></div>
+              <div class="toc-thumb"><img src="assets/events/cybersecurity.jpg" alt="Cybersecurity preview" /></div>
+            </div>
+          </section>
+        </div>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · www.armia.com</span>
+          <span class="folio-num">02</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 03 — LEADERSHIP MESSAGE
+         ================================================================ -->
+    <article class="page page--white page-leader" id="page-03" aria-label="Page 3: Leadership Message">
+      <div class="leader-accent-edge"></div>
+      <div class="page-inner" style="padding-left: 17mm;">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Perspective · Leadership</div>
+        </div>
+
+        <div class="leader-header">
+          <div>
+            <p class="kicker">Message From Our Leader</p>
+            <h2 class="headline-xl">Architects of<br /><em>What Comes Next</em></h2>
+          </div>
+
+          <div class="leader-monogram-card">
+            <div class="leader-monogram">M.</div>
+            <div class="leader-byline">
+              <strong>Mahesh S</strong>
+              <span>Chief Technology Officer<br />Armia Systems Pvt. Ltd.</span>
+            </div>
+          </div>
+        </div>
+
+        <blockquote class="pull-quote" style="margin-bottom: 7mm;">
+          “We are not just developers, engineers, or architects; we are architects of the future.
+          Our collective intelligence is our greatest asset.”
+        </blockquote>
+
+        <div class="leader-columns">
+          <p class="dropcap">
+            Team, our journey is fueled by innovation and driven by determination.
+            Each line of code, every algorithm, and every breakthrough we achieve
+            together propels us forward. Remember, challenges are not roadblocks
+            but opportunities to showcase our resilience and creativity. In the
+            realm of technology, there is always a solution waiting to be uncovered.
+          </p>
+
+          <p>
+            As we navigate the ever-evolving landscape of our industry, let us
+            embrace change as a constant companion. Our success lies not only in
+            our technical prowess but in our ability to adapt, learn, and
+            collaborate. Together, we form a dynamic force, capable of conquering
+            any obstacle in our path.
+          </p>
+
+          <p>
+            Celebrate the small victories, for they are the building blocks of our
+            larger triumphs. Let passion be the driving force behind every
+            keystroke, every line of code, and every project we undertake. We are
+            not just developers, engineers, or architects; we are architects of
+            the future. Stay curious, stay hungry for knowledge, and most
+            importantly, stay united.
+          </p>
+
+          <p>
+            Our collective intelligence is our greatest asset. Let us continue
+            pushing the boundaries of what is possible, creating solutions that
+            resonate with excellence. Remember, the impact of our work extends
+            beyond lines of code; it reaches the lives of those who benefit from
+            the technology we create.
+          </p>
+
+          <p>
+            Let us take pride in our roles as pioneers, and let the thrill of
+            innovation be our guiding light. Together, as a team, let us write
+            the code that shapes the future and propels us to new heights. The
+            possibilities are limitless, and our potential is boundless. Let us go
+            above and beyond, setting new standards and inspiring others in the
+            realm of technology.
+          </p>
+
+          <p>
+            Thank you for your dedication and hard work. Let us continue this
+            journey of innovation with enthusiasm, determination, and a shared
+            vision of success. The best is yet to come!
+          </p>
+        </div>
+
+        <div style="margin-top: 8mm; background: var(--paper); border-left: 2.5pt solid var(--armia-orange); padding: 4.5mm 6mm; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm;">
+          <div>
+            <div style="font-family:var(--font-display);font-size:6.5pt;letter-spacing:0.16em;text-transform:uppercase;color:var(--armia-orange);font-weight:600;margin-bottom:1mm;">Core Principle 01</div>
+            <div style="font-family:var(--font-serif);font-size:12pt;color:var(--ink);">Adapt &amp; Collaborate</div>
+            <div style="font-size:7pt;color:var(--muted);margin-top:0.8mm;line-height:1.4;">Technical strength multiplies when paired with openness to change.</div>
+          </div>
+          <div>
+            <div style="font-family:var(--font-display);font-size:6.5pt;letter-spacing:0.16em;text-transform:uppercase;color:var(--armia-orange);font-weight:600;margin-bottom:1mm;">Core Principle 02</div>
+            <div style="font-family:var(--font-serif);font-size:12pt;color:var(--ink);">Celebrate Small Wins</div>
+            <div style="font-size:7pt;color:var(--muted);margin-top:0.8mm;line-height:1.4;">Every steady milestone builds the foundation for larger triumphs.</div>
+          </div>
+          <div>
+            <div style="font-family:var(--font-display);font-size:6.5pt;letter-spacing:0.16em;text-transform:uppercase;color:var(--armia-orange);font-weight:600;margin-bottom:1mm;">Core Principle 03</div>
+            <div style="font-family:var(--font-serif);font-size:12pt;color:var(--ink);">Impact Beyond Code</div>
+            <div style="font-size:7pt;color:var(--muted);margin-top:0.8mm;line-height:1.4;">Build solutions that meaningfully serve the people who rely on them.</div>
+          </div>
+        </div>
+
+        <div class="leader-signoff">
+          <div>
+            <div class="leader-sig-name">Mahesh S</div>
+            <div class="leader-sig-role">Chief Technology Officer · Armia Systems Pvt. Ltd.</div>
+          </div>
+          <p class="leader-note">
+            Adapted from the CTO’s editorial letter published in the previous edition of
+            <em>The Armia Express</em>, lightly formatted for print clarity.
+          </p>
+        </div>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · Perspective</span>
+          <span class="folio-num">03</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 04 — RECOGNITION OPENER (DARK STATEMENT PAGE)
+         ================================================================ -->
+    <article class="page page--ink" id="page-04" aria-label="Page 4: Recognition Opener">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Recognition · Q1–Q3 2026</div>
+        </div>
+
+        <div class="recog-opener">
+          <div class="recog-bg-num" aria-hidden="true">21</div>
+
+          <div class="recog-top">
+            <p class="kicker kicker--white" style="color:#FF8E5B;">People &amp; Excellence</p>
+            <h2>Honoring<br />Our Best,<br /><em>Quarter by Quarter.</em></h2>
+            <p class="recog-lead">
+              Behind every dependable release, resolved ticket, and milestone across
+              2026 stands an individual who raised the standard for everyone around
+              them. On the three pages that follow, we celebrate twenty-one colleagues
+              recognized as Best Performers across Q1, Q2, and Q3 of 2026.
+            </p>
+          </div>
+
+          <div class="recog-stats">
+            <div>
+              <div class="recog-stat-num">07<span>.</span></div>
+              <div class="recog-stat-label">Quarter 01 · 2026</div>
+              <div class="recog-stat-sub">Anand S Pillai · Antony Real · Jithin Shaji · Arjun R Nath · Athira Menon · Arya Gopi · Arshitha Alikhan</div>
+            </div>
+            <div>
+              <div class="recog-stat-num">07<span>.</span></div>
+              <div class="recog-stat-label">Quarter 02 · 2026</div>
+              <div class="recog-stat-sub">Akash S · Valliyathal T · Dhinas Muhammed · Deepak OS · Navya Mohan · Parvathi VK · Scariya Thomas</div>
+            </div>
+            <div>
+              <div class="recog-stat-num">07<span>.</span></div>
+              <div class="recog-stat-label">Quarter 03 · 2026</div>
+              <div class="recog-stat-sub">Ajin SS · R Vishnudarshan · Adithya Manoj · Archana M · Rojin PM · Sachin G Nath · Shaju PD</div>
+            </div>
+          </div>
+
+          <div class="recog-bottom-index">
+            <div>
+              <p class="recog-col-title">Teams Named in 2026 Announcements</p>
+              <div class="recog-team-list">
+                <span>AlphaCloud</span>
+                <span>ExchangeFX</span>
+                <span>SupportPRO</span>
+                <span>HR</span>
+              </div>
+            </div>
+            <div style="border-left: 1pt solid rgba(255,255,255,0.2); padding-left: 6mm;">
+              <p class="recog-col-title">Editorial Note</p>
+              <p style="font-size: 7.5pt; line-height: 1.5; color: rgba(255,255,255,0.72);">
+                All portraits on pages 05–07 have been freshly prepared from Armia’s
+                official 2026 quarterly recognition announcements — presented cleanly
+                with authentic photography, verified names, and exact quarter titles.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · Recognition</span>
+          <span class="folio-num">04</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 05 — BEST PERFORMERS: QUARTER 01, 2026 (7 HONOREES)
+         ================================================================ -->
+    <article class="page" id="page-05" aria-label="Page 5: Q1 2026 Best Performers">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Best Performers · Q1 2026</div>
+        </div>
+
+        <div class="q-header">
+          <div class="q-header-left">
+            <p class="kicker">Quarterly Recognition · 07 Honorees</p>
+            <h2 class="headline-lg">Setting the <em>Pace</em></h2>
+            <p class="deck" style="margin-top:2mm;font-size:9.8pt;">
+              Opening 2026 with consistency, ownership, and dependable execution across engineering, HR, and SupportPRO.
+            </p>
+          </div>
+          <div class="q-big-mark">Q1<span>2026</span></div>
+        </div>
+
+        <div class="q1-grid-top">
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q1-anand-s-pillai.jpg" alt="Anand S Pillai" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Anand S Pillai</div>
+              <div class="awardee-role">Best Performer · Quarter 01, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q1-antony-real.jpg" alt="Antony Real" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Antony Real</div>
+              <div class="awardee-role">Best Performer · Quarter 01, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q1-jithin-shaji.jpg" alt="Jithin Shaji" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Jithin Shaji</div>
+              <div class="awardee-role">Best Performer · Quarter 01, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q1-arjun-r-nath.jpg" alt="Arjun R Nath" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Arjun R Nath</div>
+              <div class="awardee-role">Best Performer · Quarter 01, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="q1-bottom-band">
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face" style="aspect-ratio:4 / 4.7;height:auto;">
+              <img src="assets/portraits/q1-athira-menon.jpg" alt="Athira Menon" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name" style="font-size:12.5pt;">Athira Menon</div>
+              <div class="awardee-role">Best Performer · Q1</div>
+              <div class="awardee-team">Human Resources (HR)</div>
+            </figcaption>
+          </figure>
+
+          <div class="q1-support-box">
+            <div class="q1-support-label">
+              SupportPRO · Performers of the Quarter <span>Q1</span>
+            </div>
+            <div class="q1-support-duo">
+              <figure class="awardee">
+                <div class="awardee-photo">
+                  <img src="assets/portraits/q1-arya-gopi.jpg" alt="Arya Gopi" />
+                </div>
+                <figcaption class="awardee-meta">
+                  <div class="awardee-name" style="font-size:11pt;">Arya Gopi</div>
+                  <div class="awardee-role">SupportPRO · Q1</div>
+                </figcaption>
+              </figure>
+
+              <figure class="awardee">
+                <div class="awardee-photo">
+                  <img src="assets/portraits/q1-arshitha-alikhan.jpg" alt="Arshitha Alikhan" />
+                </div>
+                <figcaption class="awardee-meta">
+                  <div class="awardee-name" style="font-size:11pt;">Arshitha Alikhan</div>
+                  <div class="awardee-role">SupportPRO · Q1</div>
+                </figcaption>
+              </figure>
+            </div>
+            <p class="caption" style="margin-top:2.8mm;">
+              Recognized for commitment, positive attitude, and exceptional effort in transparent technical support.
+            </p>
+          </div>
+        </div>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · Quarter 01 Recognition</span>
+          <span class="folio-num">05</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 06 — BEST PERFORMERS: QUARTER 02, 2026 (7 HONOREES)
+         ================================================================ -->
+    <article class="page page--sand" id="page-06" aria-label="Page 6: Q2 2026 Best Performers">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Best Performers · Q2 2026</div>
+        </div>
+
+        <div class="q-header">
+          <div class="q-header-left">
+            <p class="kicker">Quarterly Recognition · 07 Honorees</p>
+            <h2 class="headline-lg">Momentum &amp; <em>Mastery</em></h2>
+            <p class="deck" style="margin-top:2mm;font-size:9.8pt;">
+              Celebrating seven colleagues whose steady craft propelled delivery across AlphaCloud, ExchangeFX, and core teams in Q2 2026.
+            </p>
+          </div>
+          <div class="q-big-mark">Q2<span>2026</span></div>
+        </div>
+
+        <div class="q2-grid-top">
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q2-akash-s.jpg" alt="Akash S" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Akash S</div>
+              <div class="awardee-role">Best Performer · Q2, 2026</div>
+              <div class="awardee-team">Team: AlphaCloud</div>
+            </figcaption>
+          </figure>
+
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q2-valliyathal-t.jpg" alt="Valliyathal T" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Valliyathal T</div>
+              <div class="awardee-role">Best Performer · Q2, 2026</div>
+              <div class="awardee-team">Team: AlphaCloud</div>
+            </figcaption>
+          </figure>
+
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q2-dhinas-muhammed.jpg" alt="Dhinas Muhammed" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Dhinas Muhammed</div>
+              <div class="awardee-role">Best Performer · Q2, 2026</div>
+              <div class="awardee-team">Team: ExchangeFX</div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="q2-team-note">
+          <strong>Team Spotlight</strong>
+          <span>Two honorees above represented <b>Team AlphaCloud</b> (Akash S &amp; Valliyathal T), alongside <b>Team ExchangeFX</b> (Dhinas Muhammed) in Q2 2026.</span>
+        </div>
+
+        <div class="q2-grid-bot">
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q2-deepak-os.jpg" alt="Deepak OS" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Deepak OS</div>
+              <div class="awardee-role">Best Performer · Q2, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q2-navya-mohan.jpg" alt="Navya Mohan" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Navya Mohan</div>
+              <div class="awardee-role">Best Performer · Q2, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q2-parvathi-vk.jpg" alt="Parvathi VK" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Parvathi VK</div>
+              <div class="awardee-role">Best Performer · Q2, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q2-scariya-thomas.jpg" alt="Scariya Thomas" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Scariya Thomas</div>
+              <div class="awardee-role">Best Performer · Q2, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="caption" style="margin-top:4mm;">
+          <strong>Note:</strong> Team designations are listed wherever explicitly stated in Armia’s official Q2 2026 announcement cards.
+        </p>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · Quarter 02 Recognition</span>
+          <span class="folio-num">06</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 07 — BEST PERFORMERS: QUARTER 03, 2026 (7 HONOREES)
+         ================================================================ -->
+    <article class="page page--white" id="page-07" aria-label="Page 7: Q3 2026 Best Performers">
+      <div class="q3-accent-bar"></div>
+      <div class="page-inner" style="padding-left: 16.5mm;">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Best Performers · Q3 2026</div>
+        </div>
+
+        <div class="q-header">
+          <div class="q-header-left">
+            <p class="kicker">Quarterly Recognition · 07 Honorees</p>
+            <h2 class="headline-lg">Finishing <em>Strong</em></h2>
+            <p class="deck" style="margin-top:2mm;font-size:9.8pt;">
+              Seven standout performers rounding out Q1–Q3 2026 with dedication, reliability, and team-first excellence.
+            </p>
+          </div>
+          <div class="q-big-mark">Q3<span>2026</span></div>
+        </div>
+
+        <div class="q3-top-row">
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q3-ajin-ss.jpg" alt="Ajin SS" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Ajin SS</div>
+              <div class="awardee-role">Best Performer · Q3, 2026</div>
+              <div class="awardee-team">SupportPRO</div>
+            </figcaption>
+          </figure>
+
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q3-r-vishnudarshan.jpg" alt="R Vishnudarshan" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">R Vishnudarshan</div>
+              <div class="awardee-role">Best Performer · Q3, 2026</div>
+              <div class="awardee-team">SupportPRO</div>
+            </figcaption>
+          </figure>
+
+          <div class="q3-callout-panel">
+            <div>
+              <div class="cp-kicker">SupportPRO · Q3</div>
+              <div class="cp-title">Calm precision, consistent care.</div>
+            </div>
+            <div class="cp-foot">
+              Two SupportPRO teammates — <strong>Ajin SS</strong> and <strong>R&nbsp;Vishnudarshan</strong> — earned Q3 2026 Best Performer honors.
+            </div>
+          </div>
+        </div>
+
+        <div class="q3-grid-mid">
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q3-adithya-manoj.jpg" alt="Adithya Manoj" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Adithya Manoj</div>
+              <div class="awardee-role">Best Performer · Q3, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q3-archana-m.jpg" alt="Archana M" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Archana M</div>
+              <div class="awardee-role">Best Performer · Q3, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q3-rojin-pm.jpg" alt="Rojin PM" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name">Rojin PM</div>
+              <div class="awardee-role">Best Performer · Q3, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="q3-grid-bot">
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q3-sachin-g-nath.jpg" alt="Sachin G Nath" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name" style="font-size:13pt;">Sachin G Nath</div>
+              <div class="awardee-role">Best Performer · Q3, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="awardee">
+            <div class="awardee-photo photo-frame--face">
+              <img src="assets/portraits/q3-shaju-pd.jpg" alt="Shaju PD" />
+            </div>
+            <figcaption class="awardee-meta">
+              <div class="awardee-name" style="font-size:13pt;">Shaju PD</div>
+              <div class="awardee-role">Best Performer · Q3, 2026</div>
+              <div class="awardee-team">Armia Systems Pvt. Ltd.</div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · Quarter 03 Recognition</span>
+          <span class="folio-num">07</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 08 — ONAM AT JYOTHIRMAYA
+         ================================================================ -->
+    <article class="page" id="page-08" aria-label="Page 8: Onam at Jyothirmaya">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Culture &amp; Community · Onam</div>
+        </div>
+
+        <div class="onam-hero-wrap">
+          <img
+            src="assets/events/onam-full.jpg"
+            alt="Full Armia team dressed in traditional Kerala kasavu attire celebrating Onam with Mahabali outside Jyothirmaya Building"
+          />
+        </div>
+
+        <div class="onam-editorial-grid">
+          <div>
+            <p class="kicker">Festival Feature · Kochi</p>
+            <h2 class="headline-lg">Harvest, Heritage<br /><em>&amp; Kasavu</em></h2>
+            <p class="deck" style="margin-top:3mm;font-size:10.5pt;">
+              Standing shoulder to shoulder outside Jyothirmaya at Infopark Phase 2,
+              the Armia team came together in timeless white-and-gold Kerala attire
+              to welcome Mahabali and celebrate Onam.
+            </p>
+          </div>
+
+          <div class="body-copy">
+            <p class="dropcap">
+              Few moments capture the spirit of a Kerala-rooted global workplace
+              quite like Onam morning. Stepping away from monitors and sprint
+              boards, colleagues across teams arrived dressed in traditional kasavu
+              mundu, sarees, and festive shirts — turning the courtyard outside
+              Jyothirmaya into a portrait of shared warmth.
+            </p>
+            <p>
+              With Mahabali at the center and the familiar palm-leaf umbrella
+              resting at the steps, the celebration reflected what makes Armia’s
+              culture enduring: a deep appreciation for community, tradition, and
+              the simple joy of gathering together as one team.
+            </p>
+          </div>
+        </div>
+
+        <div class="onam-detail-strip">
+          <figure>
+            <div class="photo-frame photo-frame--top">
+              <img src="assets/events/onam-detail-left.jpg" alt="Armia colleagues in festive kasavu attire during Onam" />
+            </div>
+            <figcaption class="caption"><strong>Left wing.</strong> Colleagues gathered outside the Jyothirmaya entrance.</figcaption>
+          </figure>
+
+          <figure>
+            <div class="photo-frame photo-frame--top">
+              <img src="assets/events/onam-detail-center.jpg" alt="Mahabali standing at the center of the Onam group portrait" />
+            </div>
+            <figcaption class="caption"><strong>Center frame.</strong> Mahabali welcoming the team in festive splendor.</figcaption>
+          </figure>
+
+          <figure>
+            <div class="photo-frame photo-frame--top">
+              <img src="assets/events/onam-detail-right.jpg" alt="Armia team smiling together during Onam celebration" />
+            </div>
+            <figcaption class="caption"><strong>Right wing.</strong> Kasavu gold, bright smiles, and shared pride.</figcaption>
+          </figure>
+        </div>
+
+        <div style="margin-top:4.5mm;border-top:0.6pt solid var(--rule);padding-top:2.5mm;display:flex;justify-content:space-between;font-family:var(--font-display);font-size:6.8pt;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);">
+          <span>Location: Jyothirmaya Building, Infopark Phase 2, Kakkanad</span>
+          <span>Onam Portrait Archive</span>
+        </div>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · Culture &amp; Community</span>
+          <span class="folio-num">08</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 09 — VISHU & MOMENTS BEYOND THE DESK (JITHINDAS)
+         ================================================================ -->
+    <article class="page page--sand" id="page-09" aria-label="Page 9: Vishu and Jithindas Milestone">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Festivals &amp; Personal Milestones</div>
+        </div>
+
+        <section class="split-feature-top">
+          <div>
+            <p class="kicker">Seasonal Tradition · Kochi</p>
+            <h2 class="headline-lg" style="font-size:26pt;">A Fresh Season:<br /><em>Vishu at Jyothirmaya</em></h2>
+            <p class="body-copy" style="margin-top:3.5mm;">
+              Marking the auspicious beginning of a new season, Armia’s Kochi
+              team once again stepped onto the Jyothirmaya steps dressed in crisp
+              mundus, sarees, and festive hues. Framed under the building’s iconic
+              glass façade, the annual Vishu group portrait captures a quiet pause
+              of optimism, gratitude, and camaraderie shared across departments.
+            </p>
+          </div>
+
+          <div>
+            <div class="vishu-frame">
+              <img src="assets/events/vishu.jpg" alt="Armia team celebrating Vishu outside Jyothirmaya Building" />
+            </div>
+            <p class="caption">
+              <strong>Vishu gathering.</strong> Team members outside Jyothirmaya Building, Infopark Phase 2, Kakkanad.
+            </p>
+          </div>
+        </section>
+
+        <section class="milestone-section">
+          <div style="display:flex;justify-content:space-between;align-items:flex-end;">
+            <div>
+              <p class="kicker">Life Outside Work · Warm Wishes</p>
+              <h2 class="headline-lg">Moments <em>Beyond the Desk</em></h2>
+            </div>
+            <span style="font-family:var(--font-display);font-size:7pt;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);padding-bottom:1.5mm;">
+              Community Spotlight
+            </span>
+          </div>
+
+          <div class="milestone-photo-wrap">
+            <img src="assets/events/jithindas-couple.jpg" alt="Jithindas and partner photographed together in front of ornate marble temple architecture" />
+          </div>
+
+          <div class="milestone-caption-row">
+            <div>
+              <div style="font-family:var(--font-serif);font-size:15pt;color:var(--ink);font-weight:500;">Celebrating Jithindas</div>
+              <p class="caption" style="font-size:7.6pt;margin-top:1.5mm;color:var(--ink-soft);">
+                A bright snapshot submitted to this edition of <em>The Armia Express</em> —
+                wishing Jithindas and family continued happiness, adventure, and wonderful
+                memories together in the years ahead.
+              </p>
+            </div>
+            <div style="border-left:1.5pt solid var(--armia-orange);padding-left:4.5mm;">
+              <p style="font-family:var(--font-serif);font-style:italic;font-size:10.5pt;line-height:1.38;color:var(--ink);">
+                “Because the stories that define Armia don’t begin and end at the office door — they live in the milestones we cheer on together.”
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · Festivals &amp; Milestones</span>
+          <span class="folio-num">09</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 10 — INTERNATIONAL WOMEN'S DAY
+         ================================================================ -->
+    <article class="page page--rose" id="page-10" aria-label="Page 10: International Women's Day">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Community Tribute · Women’s Day</div>
+        </div>
+
+        <div class="wd-header">
+          <div>
+            <p class="kicker kicker--rose">International Women’s Day</p>
+            <h2 class="headline-lg" style="color:var(--ink);">
+              She Leads.<br />
+              She Achieves.<br />
+              <em style="color:var(--rose-editorial);">She Inspires.</em>
+            </h2>
+            <p class="body-copy" style="margin-top:3.5mm;">
+              Across engineering, technical support, human resources, operations,
+              and leadership, the women of Armia shape our culture every single day.
+              This International Women’s Day, colleagues across the Kochi office
+              celebrated with heartfelt tokens of appreciation and a mosaic tribute
+              bringing together smiling faces from across our teams.
+            </p>
+          </div>
+
+          <div class="wd-mosaic-box">
+            <img src="assets/events/womens-day-mosaic.png" alt="Heart-shaped photo mosaic of the Women of Armia" />
+          </div>
+        </div>
+
+        <div class="wd-quote-band">
+          <p>“She Leads. She Achieves. She Inspires. — Women of Armia”</p>
+          <span>Armia Systems Tribute</span>
+        </div>
+
+        <div class="wd-collage-frame">
+          <img src="assets/events/womens-day-collage.jpg" alt="Photo collage of Women's Day gift distribution and celebrations inside Armia's office" />
+        </div>
+
+        <p class="caption" style="margin-top:2.5mm;display:flex;justify-content:space-between;">
+          <span><strong>Office celebration archive.</strong> Colleagues presenting appreciation gifts across departments during Women’s Day at Armia.</span>
+          <span style="color:var(--rose-editorial);font-weight:600;">Women of Armia</span>
+        </p>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · International Women’s Day</span>
+          <span class="folio-num">10</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 11 — INTERNATIONAL MEN'S DAY
+         ================================================================ -->
+    <article class="page page--slate" id="page-11" aria-label="Page 11: International Men's Day">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Community Tribute · Men’s Day</div>
+        </div>
+
+        <div class="md-layout">
+          <div class="md-poster-wrap">
+            <img src="assets/events/mens-day.jpg" alt="International Men's Day celebration collage showing handmade appreciation gifts and smiling Armia colleagues" />
+          </div>
+
+          <div class="md-side">
+            <div>
+              <p class="kicker" style="color:#FF8E5B;">International Men’s Day</p>
+              <h2>Handmade Gifts.<br /><em>Real Smiles.</em></h2>
+              <div class="body-copy">
+                <p>
+                  Gratitude hits differently when it carries a personal touch.
+                  For Men’s Day at Armia, desks were lined with thoughtful,
+                  individually wrapped gifts and personal notes thanking the men
+                  across our teams for showing up every day with steadiness,
+                  humor, and care.
+                </p>
+                <p>
+                  From lighthearted handovers across the floor to quiet moments
+                  of genuine appreciation, the day stood as a warm reminder that
+                  a strong workplace culture notices the people behind the work.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <blockquote class="md-pull">
+                “Thank you for being the heart of our workplace.”
+              </blockquote>
+              <div class="md-tags" style="margin-top:4mm;">
+                Workplace Culture · Employee Engagement<br />
+                Team Appreciation · Armia Systems
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="md-bottom-note">
+          <strong>“Handmade gifts. Real smiles. Big appreciation.”</strong>
+          <span>Celebrating the Men of Armia</span>
+        </div>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · International Men’s Day</span>
+          <span class="folio-num">11</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 12 — SPORTS & CRICKET
+         ================================================================ -->
+    <article class="page page--white" id="page-12" aria-label="Page 12: Cricket and Sporting Spirit">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Sports &amp; Camaraderie · Cricket</div>
+        </div>
+
+        <div class="sports-hero">
+          <img src="assets/events/cricket-wide.jpg" alt="Armia cricket team gathered on the turf under floodlights at Vathiyayath Sports Hub" />
+          <div class="sports-hero-tag">Vathiyayath Sports Hub</div>
+        </div>
+
+        <div class="sports-mid">
+          <div>
+            <p class="kicker">Sports &amp; Team Spirit</p>
+            <h2 class="headline-lg">Beyond the Code.<br /><em>Under the Lights.</em></h2>
+            <p class="body-copy" style="margin-top:3.5mm;">
+              Long after work wraps for the day, a different kind of teamwork
+              takes over on the turf. Gathering under the floodlights at
+              Vathiyayath Sports Hub, Armia’s cricket squad traded keyboards for
+              bats, gloves, and spirited friendly competition — keeping alive a
+              sporting tradition rooted across our company culture.
+            </p>
+          </div>
+
+          <div class="sports-fact-card">
+            <h4>Sporting Heritage</h4>
+            <p>
+              From inter-department tournaments (featured in the previous edition
+              with 11 men’s teams and 3 women’s teams) to evening turf matches,
+              cricket continues to unite colleagues from every corner of Armia.
+            </p>
+          </div>
+        </div>
+
+        <div class="sports-second-photo">
+          <img src="assets/events/cricket-team.jpg" alt="Closer group portrait of the Armia cricket team on the turf" />
+        </div>
+        <p class="caption" style="margin-top:2.2mm;">
+          <strong>Squad portrait.</strong> Armia teammates lined up on the pitch at Vathiyayath Sports Hub before taking play under the lights.
+        </p>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · Sports &amp; Active Life</span>
+          <span class="folio-num">12</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 13 — FOOTBALL JERSEY DAY & OFFICE WELLNESS GATHERINGS
+         ================================================================ -->
+    <article class="page" id="page-13" aria-label="Page 13: Football and Office Wellness">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Team Spirit &amp; Wellness</div>
+        </div>
+
+        <p class="kicker">Office Culture · Jersey Day</p>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:8mm;">
+          <h2 class="headline-lg">Game On: <em>Colors &amp; Spirit</em></h2>
+          <p class="caption" style="max-width:68mm;text-align:right;margin:0;padding-bottom:1.5mm;">
+            Club crests, national kits, and a classic red match ball — colleagues showing up in their favorite football jerseys at the office.
+          </p>
+        </div>
+
+        <div class="fb-photo-wrap">
+          <img src="assets/events/football.jpg" alt="Armia colleagues wearing international and club football jerseys holding a red football in the office" />
+        </div>
+
+        <div class="wellness-divider">
+          <div>
+            <p class="kicker" style="margin-bottom:1mm;">Community &amp; Care</p>
+            <h3 class="headline-md">Health Camp &amp; <em>Office Gatherings</em></h3>
+          </div>
+          <p class="body-copy" style="max-width:86mm;text-align:right;font-size:7.8pt;">
+            Moments gathered around the Armia reception desk and workplace floor,
+            bringing teams together for wellbeing initiatives and shared appreciation.
+          </p>
+        </div>
+
+        <div class="wellness-grid">
+          <figure>
+            <div class="photo-frame photo-frame--top">
+              <img src="assets/events/health-camp-2.jpg" alt="Armia team standing together behind the orange reception desk in front of the Armia Systems logo" />
+            </div>
+            <figcaption class="caption">
+              <strong>At reception.</strong> Colleagues gathered beneath the Armia Systems wall mark at our Kochi office.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <div class="photo-frame photo-frame--top">
+              <img src="assets/events/health-camp-1.jpg" alt="Armia colleagues smiling together inside the office during a team gathering" />
+            </div>
+            <figcaption class="caption">
+              <strong>Across the floor.</strong> Team smiles from the office health camp archive.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · Team Spirit &amp; Wellness</span>
+          <span class="folio-num">13</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 14 — CYBERSECURITY AWARENESS
+         ================================================================ -->
+    <article class="page page--cool" id="page-14" aria-label="Page 14: Cybersecurity Awareness">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Knowledge &amp; Security Awareness</div>
+        </div>
+
+        <div class="cyber-grid">
+          <div class="cyber-left">
+            <div>
+              <p class="kicker">In-Office Session · Learning</p>
+              <h2 class="headline-lg" style="font-size:30pt;">
+                Security Starts<br />With <em>Every Click</em>
+              </h2>
+              <p class="body-copy" style="margin-top:4mm;">
+                As a technology partner trusted with sensitive systems and client
+                operations across borders, security awareness is everyone’s shared
+                responsibility. Armia hosted an in-office session titled
+                <strong>“Why Cyber Security Matters”</strong>, reminding colleagues
+                that everyday vigilance protects both personal lives and customer trust.
+              </p>
+
+              <ul class="cyber-list">
+                <li>
+                  <span class="cl-num">01</span>
+                  <div>
+                    <span class="cl-text">Digital life is everyday life.</span>
+                    <span class="cl-sub">Connected workflows, cloud tools, and messaging make awareness essential for every role.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="cl-num">02</span>
+                  <div>
+                    <span class="cl-text">Cyber criminals target everyone.</span>
+                    <span class="cl-sub">Threats are rarely limited to high-profile systems — individual habits form the front line.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="cl-num">03</span>
+                  <div>
+                    <span class="cl-text">One mistake carries real cost.</span>
+                    <span class="cl-sub">As highlighted during the session: financial loss, identity theft, privacy breaches, and emotional stress.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="cyber-clocks">
+                <div class="cyber-clocks-label">One Team · Three Global Clocks</div>
+                <div class="cyber-clocks-row">
+                  <div>Chicago<span>Americas</span></div>
+                  <div>India<span>Kochi HQ</span></div>
+                  <div>Singapore<span>Asia-Pacific</span></div>
+                </div>
+              </div>
+              <p class="caption" style="margin-top:2.2mm;">
+                Key takeaways above reflect the slide visible during the office awareness session photographed on the right.
+              </p>
+            </div>
+          </div>
+
+          <figure style="display:flex;flex-direction:column;justify-content:center;min-height:0;">
+            <div class="cyber-photo">
+              <img src="assets/events/cybersecurity.jpg" alt="Colleague presenting 'Why Cyber Security Matters' in the Armia office beneath Chicago, India, and Singapore wall clocks" />
+            </div>
+            <figcaption class="caption">
+              <strong>Live briefing.</strong> Team members attending the <em>Why Cyber Security Matters</em> session inside Armia’s Kochi workspace.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · Knowledge &amp; Security</span>
+          <span class="folio-num">14</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 15 — CERTIFICATIONS & EDITION RECAP
+         ================================================================ -->
+    <article class="page" id="page-15" aria-label="Page 15: Certifications and Footprint">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Standards &amp; Organizational Footprint</div>
+        </div>
+
+        <p class="kicker">Trust &amp; Quality Standards</p>
+        <h2 class="headline-xl">Built on <em>Standards</em><br />That Last</h2>
+        <p class="deck" style="margin-top:3mm;max-width:146mm;">
+          Across engineering, security, and workplace culture, Armia’s established
+          international certifications and recognition standards guide how we serve
+          clients and support our people.
+        </p>
+
+        <div class="cert-grid">
+          <article class="cert-card cert-card--accent">
+            <div>
+              <div class="cert-code">Quality · QMS</div>
+              <h3 class="cert-name">ISO<br />9001:2015</h3>
+              <p class="cert-desc">
+                The internationally recognized standard for quality management
+                systems (QMS), demonstrating consistent delivery of products and
+                services that meet regulatory requirements and exceed customer
+                expectations.
+              </p>
+            </div>
+            <div class="cert-status">Quality Management System</div>
+          </article>
+
+          <article class="cert-card">
+            <div>
+              <div class="cert-code">Security · ISMS</div>
+              <h3 class="cert-name">ISO<br />27001:2013</h3>
+              <p class="cert-desc">
+                An internationally recognized standard for information security
+                management systems (ISMS), affirming best practices to protect
+                sensitive information, mitigate security risks, and safeguard
+                client and stakeholder interests.
+              </p>
+            </div>
+            <div class="cert-status">Information Security</div>
+          </article>
+
+          <article class="cert-card">
+            <div>
+              <div class="cert-code">Culture · India</div>
+              <h3 class="cert-name">Great Place<br />to Work®</h3>
+              <p class="cert-desc">
+                Recognition celebrating the dedication of every colleague in
+                fostering a positive, supportive, and rewarding workplace
+                environment across Armia Systems.
+              </p>
+            </div>
+            <div class="cert-status">Ref. Cert: Sep 2023 – Sep 2024</div>
+          </article>
+        </div>
+
+        <section class="recap-section">
+          <p class="kicker">At a Glance · Inside This Edition</p>
+          <div class="recap-grid">
+            <div class="recap-item">
+              <span class="recap-num">21</span>
+              <div>
+                <strong>Best Performers (Q1–Q3 2026)</strong>
+                <span>Seven quarterly achievers in each of Q1, Q2, and Q3 across AlphaCloud, ExchangeFX, HR, SupportPRO, and Armia teams.</span>
+              </div>
+            </div>
+            <div class="recap-item">
+              <span class="recap-num">02</span>
+              <div>
+                <strong>Traditional Festivals</strong>
+                <span>Full-team Onam and Vishu portraits captured outside Jyothirmaya at Infopark Phase 2, Kakkanad.</span>
+              </div>
+            </div>
+            <div class="recap-item">
+              <span class="recap-num">02</span>
+              <div>
+                <strong>Culture &amp; Appreciation Days</strong>
+                <span>International Women’s Day mosaic &amp; celebrations alongside Men’s Day handmade appreciation gifts.</span>
+              </div>
+            </div>
+            <div class="recap-item">
+              <span class="recap-num">04</span>
+              <div>
+                <strong>Community, Sports &amp; Learning</strong>
+                <span>Cricket under the lights, Football Jersey Day, office wellness gatherings, and Cybersecurity Awareness.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="hq-band">
+          <div>
+            <strong>Headquarters · Kochi</strong>
+            <p>
+              <b>Armia Systems Private Limited</b><br />
+              Third Floor, Jyothirmaya Building, Infopark Phase 2<br />
+              Kakkanad, Kochi, Kerala 682030, India · <b>www.armia.com</b>
+            </p>
+          </div>
+          <img src="assets/brand/armia-logo-light.png" alt="Armia Systems Pvt. Ltd." />
+        </div>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · Standards &amp; Footprint</span>
+          <span class="folio-num">15</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 16 — BACK COVER / CLOSING PAGE
+         ================================================================ -->
+    <article class="page page--ink page-back" id="page-16" aria-label="Page 16: Back Cover">
+      <div class="back-watermark" aria-hidden="true">ARMIA</div>
+      <div class="back-orange-bar"></div>
+
+      <div class="back-content">
+        <div class="back-top">
+          <span>The Armia Express · 2026 Edition</span>
+          <span>Closing Note · 16</span>
+        </div>
+
+        <div class="back-center">
+          <img src="assets/brand/armia-logo-dark.png" alt="Armia Systems Pvt. Ltd." class="back-logo" />
+          <h2 class="back-statement">
+            Thank you for being<br />
+            part of the story.<br />
+            <em>The best is yet to come.</em>
+          </h2>
+          <p class="back-sub">
+            Every achievement featured in these pages — from quarterly honors and
+            awareness briefings to festive portraits and late-evening cricket — is
+            built by the people who make Armia Systems what it is.
+          </p>
+        </div>
+
+        <dl class="back-footer">
+          <div>
+            <dt>Visit Us</dt>
+            <dd>
+              Armia Systems Pvt. Ltd.<br />
+              Third Floor, Jyothirmaya Building<br />
+              Infopark Phase 2, Kakkanad<br />
+              Kochi, Kerala 682030, India
+            </dd>
+          </div>
+          <div>
+            <dt>Global Presence</dt>
+            <dd>
+              Chicago · India · Singapore<br />
+              www.armia.com
+            </dd>
+          </div>
+          <div>
+            <dt>Publication</dt>
+            <dd>
+              The Armia Express<br />
+              2026 Edition (Q1–Q3)<br />
+              © Armia Systems Pvt. Ltd.
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </article>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

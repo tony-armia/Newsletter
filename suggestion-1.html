@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Armia Express — 2026 Edition (Suggestion 1: Swiss Editorial Split)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="suggestions.css" />
+</head>
+<body>
+
+  <!-- Floating Browser Preview Toolbar (Automatically Hidden in Print / PDF) -->
+  <header class="preview-toolbar" aria-label="Newsletter preview controls">
+    <div class="toolbar-left">
+      <span class="toolbar-dot"></span>
+      <span class="toolbar-title">The Armia Express</span>
+      <span class="toolbar-meta">Suggestion 1 · Swiss Editorial Split · Pages 01–03</span>
+    </div>
+
+    <div class="toolbar-center">
+      <button type="button" class="tb-btn" id="prevPageBtn" title="Previous page">← Prev</button>
+      <span class="tb-page-readout" id="pageReadout">01 / 03</span>
+      <button type="button" class="tb-btn" id="nextPageBtn" title="Next page">Next →</button>
+      <button type="button" class="tb-btn tb-btn--group-start active" id="singleViewBtn">Single</button>
+      <button type="button" class="tb-btn" id="spreadViewBtn">Spread</button>
+    </div>
+
+    <div class="toolbar-right">
+      <button type="button" class="tb-btn tb-btn-primary" id="printBtn">Print / Export PDF</button>
+    </div>
+  </header>
+
+  <main class="magazine" id="magazine">
+
+    <!-- ================================================================
+         PAGE 01 — FRONT COVER (SWISS SPLIT HORIZON)
+         ================================================================ -->
+    <article class="page v1-cover page-cover" id="page-01" aria-label="Page 1: Front Cover">
+      <header class="v1-cover-top">
+        <div class="v1-cover-bar">
+          <img src="assets/brand/armia-logo-light.png" alt="Armia Systems Pvt. Ltd." class="v1-cover-logo" />
+          <div class="v1-cover-bar-meta">
+            <span>Annual Culture Review</span>
+            <span class="v1-cover-bar-dot" aria-hidden="true"></span>
+            <span>Kochi · Chicago · Singapore</span>
+          </div>
+        </div>
+
+        <div class="v1-cover-title-row">
+          <div>
+            <p class="v1-cover-eyebrow">Corporate Culture &amp; People Journal</p>
+            <h1 class="v1-cover-title">
+              The Armia
+              <em>Express</em>
+            </h1>
+          </div>
+
+          <div class="v1-cover-issue">
+            <div class="v1-cover-year-kicker">Edition</div>
+            <div class="v1-cover-year">2026</div>
+            <p class="v1-cover-deck">
+              People, craft, celebrations, and milestones across Armia Systems.
+            </p>
+          </div>
+        </div>
+      </header>
+
+      <div class="v1-cover-photo-wrap">
+        <img
+          src="assets/events/onam-full.jpg"
+          alt="Armia Systems team in traditional Kerala kasavu attire celebrating Onam with Mahabali outside Jyothirmaya, Infopark Phase 2, Kochi"
+          class="v1-cover-photo"
+        />
+        <div class="v1-cover-scrim" aria-hidden="true"></div>
+        <div class="v1-cover-caption-bar">
+          <div>
+            <div class="v1-cap-kicker">Cover Feature · Kochi Campus</div>
+            <div class="v1-cap-title">Onam at Jyothirmaya: Harvest &amp; Kasavu</div>
+          </div>
+          <div class="v1-cap-pointers">
+            <span><strong>03</strong>Leadership</span>
+            <span><strong>04</strong>21 Achievers</span>
+            <span><strong>08</strong>Culture &amp; Life</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 02 — TABLE OF CONTENTS (SWISS MASTHEAD PILLAR & CLEAN INDEX)
+         ================================================================ -->
+    <article class="page" id="page-02" aria-label="Page 2: Table of Contents">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Contents &amp; Masthead</div>
+        </div>
+
+        <div class="v1-toc-grid">
+          <aside class="v1-masthead">
+            <div>
+              <div class="v1-mh-kicker">Edition</div>
+              <div class="v1-mh-year">2026</div>
+              <div class="v1-mh-rule" aria-hidden="true"></div>
+              <p class="v1-mh-lead">
+                An annual portrait of Armia’s engineering craft, quarterly excellence,
+                cultural celebrations, and shared life beyond the desk.
+              </p>
+            </div>
+
+            <dl class="v1-mh-dl">
+              <dt>Publisher</dt>
+              <dd>Armia Systems Pvt. Ltd.</dd>
+
+              <dt>Headquarters</dt>
+              <dd>
+                Third Floor, Jyothirmaya Bldg.<br />
+                Infopark Phase 2, Kakkanad<br />
+                Kochi, Kerala 682030, India
+              </dd>
+
+              <dt>Global Time Zones</dt>
+              <dd>Chicago · India · Singapore</dd>
+
+              <dt>On the Cover</dt>
+              <dd>Onam team portrait outside Jyothirmaya, Kochi.</dd>
+            </dl>
+
+            <div class="v1-mh-foot">
+              <img src="assets/brand/armia-logo-dark.png" alt="Armia Systems Pvt. Ltd." class="v1-mh-logo" />
+              <div class="v1-mh-url">www.armia.com · 18 Pages</div>
+            </div>
+          </aside>
+
+          <section class="v1-index">
+            <div class="v1-index-head">
+              <div>
+                <p class="kicker" style="margin-bottom:1.5mm;">Inside This Issue</p>
+                <h2>Contents</h2>
+              </div>
+              <span class="v1-index-edition">Annual Highlights · 2026</span>
+            </div>
+
+            <div class="v1-toc-sections">
+              <div>
+                <div class="v1-toc-sec-label">01 · Perspective</div>
+                <div class="v1-toc-row">
+                  <span class="v1-toc-pg">03</span>
+                  <div>
+                    <div class="v1-toc-name">Architects of What Comes Next</div>
+                    <div class="v1-toc-sub">CTO Mahesh S on curiosity, resilience, and shared purpose.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="v1-toc-sec-label">02 · Recognition</div>
+                <div class="v1-toc-row">
+                  <span class="v1-toc-pg">04</span>
+                  <div>
+                    <div class="v1-toc-name">Honoring Our Best — 2026 Index</div>
+                    <div class="v1-toc-sub">21 quarterly honorees across AlphaCloud, ExchangeFX, HR, and SupportPRO.</div>
+                  </div>
+                </div>
+                <div class="v1-toc-row">
+                  <span class="v1-toc-pg">05–07</span>
+                  <div>
+                    <div class="v1-toc-name">Q1, Q2 &amp; Q3 Best Performers</div>
+                    <div class="v1-toc-sub">Seven quarterly standouts per quarter with portraits and team honors.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="v1-toc-sec-label">03 · Culture &amp; Community</div>
+                <div class="v1-toc-row">
+                  <span class="v1-toc-pg">08</span>
+                  <div>
+                    <div class="v1-toc-name">Onam &amp; Vishu at Jyothirmaya</div>
+                    <div class="v1-toc-sub">Harvest traditions, kasavu attire, and Mahabali outside our Kochi campus.</div>
+                  </div>
+                </div>
+                <div class="v1-toc-row">
+                  <span class="v1-toc-pg">09–10</span>
+                  <div>
+                    <div class="v1-toc-name">Christmas at Armia</div>
+                    <div class="v1-toc-sub">Secret Santa, cake cutting, reception crib, and year-end warmth.</div>
+                  </div>
+                </div>
+                <div class="v1-toc-row">
+                  <span class="v1-toc-pg">11–12</span>
+                  <div>
+                    <div class="v1-toc-name">Women’s Day &amp; Men’s Day Tributes</div>
+                    <div class="v1-toc-sub">Celebrating leadership, handmade appreciation, and workplace camaraderie.</div>
+                  </div>
+                </div>
+                <div class="v1-toc-row">
+                  <span class="v1-toc-pg">13</span>
+                  <div>
+                    <div class="v1-toc-name">Moments Beyond the Desk</div>
+                    <div class="v1-toc-sub">Jithindas milestone wishes and Aparna R.’s classical stage comeback.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="v1-toc-sec-label">04 · Active Life, Security &amp; Standards</div>
+                <div class="v1-toc-row">
+                  <span class="v1-toc-pg">14–15</span>
+                  <div>
+                    <div class="v1-toc-name">Sports, Football &amp; Campus Gatherings</div>
+                    <div class="v1-toc-sub">Turf cricket nights at Vathiyayath Hub, jersey day, and wellness camp.</div>
+                  </div>
+                </div>
+                <div class="v1-toc-row">
+                  <span class="v1-toc-pg">16–17</span>
+                  <div>
+                    <div class="v1-toc-name">Cybersecurity Awareness &amp; Certifications</div>
+                    <div class="v1-toc-sub">Security mindset, ISO 9001 &amp; 27001, and Great Place to Work® recognition.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="v1-toc-feature">
+              <div class="v1-toc-feature-photo">
+                <img src="assets/events/christmas-team.jpg" alt="Armia team gathered inside our Kochi studio during year-end celebrations" />
+              </div>
+              <div class="v1-toc-feature-copy">
+                <div class="kicker" style="margin-bottom:0.8mm;">Studio Highlight · p.09</div>
+                <h4>Year-End Spirit at Infopark</h4>
+                <p>Warmth, gratitude, and festive moments recorded inside our Kochi office.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="page-folio">
+          <span>Armia Systems Pvt. Ltd. · www.armia.com</span>
+          <span class="folio-num">02</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ================================================================
+         PAGE 03 — LEADERSHIP MESSAGE (CLASSIC GALLERY OPENER)
+         ================================================================ -->
+    <article class="page page--white" id="page-03" aria-label="Page 3: Leadership Message">
+      <div class="page-inner">
+        <div class="running-head">
+          <div class="rh-brand">The Armia Express <span>/</span> 2026 Edition</div>
+          <div>Perspective · Leadership</div>
+        </div>
+
+        <section class="v1-leader-hero">
+          <div class="v1-leader-title-col">
+            <div>
+              <p class="kicker">Message From Our Leader</p>
+              <h2 class="v1-leader-title">
+                Architects of
+                <em>What Comes Next</em>
+              </h2>
+            </div>
+
+            <blockquote class="v1-leader-quote">
+              “We are not just developers, engineers, or architects; we are architects
+              of the future. Our collective intelligence is our greatest asset.”
+            </blockquote>
+          </div>
+
+          <figure class="v1-leader-portrait-col">
+            <div class="v1-leader-photo">
+              <img src="assets/portraits/cto-mahesh-s.jpg" alt="Mahesh S, Chief Technology Officer, Armia Systems Pvt. Ltd." />
+            </div>
+            <figcaption class="v1-leader-byline">
+              <strong>Mahesh S</strong>
+              <span>Chief Technology Officer · Armia Systems Pvt. Ltd.</span>
+            </figcaption>
+          </figure>
+        </section>
+
+        <div class="v1-letter-cols">
+          <p class="dropcap">
+            Team, our journey is fueled by innovation and driven by determination.
+            Each line of code, every algorithm, and every breakthrough we achieve
+            together propels us forward. Remember, challenges are not roadblocks
+            but opportunities to showcase our resilience and creativity. In the
+            realm of technology, there is always a solution waiting to be uncovered.
+          </p>
+
+          <p>
+            As we navigate the ever-evolving landscape of our industry, let us
+            embrace change as a constant companion. Our success lies not only in
+            our technical prowess but in our ability to adapt, learn, and
+            collaborate. Together, we form a dynamic force, capable of conquering
+            any obstacle in our path.
+          </p>
+
+          <p>
+            Celebrate the small victories, for they are the building blocks of our
+            larger triumphs. Let passion be the driving force behind every
+            keystroke, every line of code, and every project we undertake. We are
+            not just developers, engineers, or architects; we are architects of
+            the future. Stay curious, stay hungry for knowledge, and most
+            importantly, stay united.
+          </p>
+
+          <p>
+            Our collective intelligence is our greatest asset. Let us continue
+            pushing the boundaries of what is possible, creating solutions that
+            resonate with excellence. Remember, the impact of our work extends
+            beyond lines of code; it reaches the lives of those who benefit from
+            the technology we create.
+          </p>
+
+          <p>
+            Let us take pride in our roles as pioneers, and let the thrill of
+            innovation be our guiding light. Together, as a team, let us write
+            the code that shapes the future and propels us to new heights. The
+            possibilities are limitless, and our potential is boundless. Let us go
+            above and beyond, setting new standards and inspiring others in the
+            realm of technology.
+          </p>
+
+          <p>
+            Thank you for your dedication and hard work. Let us continue this
+            journey of innovation with enthusiasm, determination, and a shared
+            vision of success. The best is yet to come!
+          </p>
+        </div>
+
+        <footer class="v1-leader-sign-row">
+          <div>
+            <span class="v1-sign-name">Mahesh S</span>
+            <span class="v1-sign-role">Chief Technology Officer · Armia Systems</span>
+          </div>
+          <div class="v1-sign-pillars">
+            Adapt<span>·</span>Celebrate<span>·</span>Impact
+          </div>
+        </footer>
+
+        <div class="page-folio" style="margin-top:4mm;">
+          <span>Armia Systems Pvt. Ltd. · Perspective</span>
+          <span class="folio-num">03</span>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1031 @@
+/* ==========================================================================
+   THE ARMIA EXPRESS — 2026 EDITION
+   Editorial Design Suggestions (Pages 01–03)
+   Layered cleanly on Armia's core palette & typography from styles.css.
+   ========================================================================== */
+
+/* ==========================================================================
+   SUGGESTION 1 — SWISS EDITORIAL SPLIT (LIGHT HORIZON, ARCHITECTURAL GRID)
+   ========================================================================== */
+
+.v1-cover {
+  background: var(--paper);
+  display: flex;
+  flex-direction: column;
+}
+
+.v1-cover-top {
+  flex: 0 0 112mm;
+  padding: 11mm 15mm 9mm;
+  background: var(--paper);
+  border-bottom: 2.5pt solid var(--armia-orange);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.v1-cover-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 3.5mm;
+  border-bottom: 0.6pt solid var(--rule-strong);
+  font-family: var(--font-display);
+  font-size: 7pt;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.v1-cover-logo {
+  height: 9.9mm;
+  width: auto;
+}
+
+.v1-cover-bar-meta {
+  display: flex;
+  align-items: center;
+  gap: 5mm;
+  color: var(--ink-soft);
+}
+
+.v1-cover-bar-dot {
+  width: 3px;
+  height: 3px;
+  background: var(--armia-orange);
+  display: inline-block;
+}
+
+.v1-cover-title-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10mm;
+}
+
+.v1-cover-eyebrow {
+  font-family: var(--font-display);
+  font-size: 7.5pt;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--armia-orange);
+  margin-bottom: 3mm;
+}
+
+.v1-cover-title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 59pt;
+  line-height: 0.90;
+  letter-spacing: -0.028em;
+  color: var(--ink);
+}
+
+.v1-cover-title em {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 54pt;
+  margin-top: 1.5mm;
+  color: var(--ink);
+}
+
+.v1-cover-issue {
+  text-align: right;
+  max-width: 58mm;
+}
+
+.v1-cover-year-kicker {
+  font-family: var(--font-display);
+  font-size: 6.8pt;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.v1-cover-year {
+  font-family: var(--font-serif);
+  font-size: 46pt;
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin: 1mm 0 2.5mm;
+}
+
+.v1-cover-deck {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 10pt;
+  line-height: 1.38;
+  color: var(--ink-soft);
+  padding-top: 2.5mm;
+  border-top: 0.6pt solid var(--rule);
+}
+
+.v1-cover-photo-wrap {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.v1-cover-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 46%;
+}
+
+.v1-cover-scrim {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 36mm;
+  background: linear-gradient(
+    to top,
+    rgba(16, 20, 27, 0.92) 0%,
+    rgba(16, 20, 27, 0.62) 55%,
+    rgba(16, 20, 27, 0) 100%
+  );
+}
+
+.v1-cover-caption-bar {
+  position: absolute;
+  left: 15mm;
+  right: 15mm;
+  bottom: 8mm;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8mm;
+  color: #FFFFFF;
+}
+
+.v1-cap-kicker {
+  font-family: var(--font-display);
+  font-size: 6.5pt;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #FF9466;
+  margin-bottom: 1mm;
+}
+
+.v1-cap-title {
+  font-family: var(--font-serif);
+  font-size: 15.5pt;
+  font-weight: 400;
+  line-height: 1.12;
+  color: #FFFFFF;
+}
+
+.v1-cap-pointers {
+  display: flex;
+  align-items: center;
+  gap: 4.5mm;
+  font-family: var(--font-display);
+  font-size: 7pt;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.88);
+  white-space: nowrap;
+  padding-bottom: 1mm;
+}
+
+.v1-cap-pointers strong {
+  color: #FF9466;
+  font-weight: 700;
+  margin-right: 1.2mm;
+}
+
+/* ---------- Suggestion 1 · Page 02 (Swiss Masthead Pillar + Clean Index) ---------- */
+
+.v1-toc-grid {
+  display: grid;
+  grid-template-columns: 60mm 1fr;
+  gap: 9mm;
+  flex: 1;
+  min-height: 0;
+}
+
+.v1-masthead {
+  background: var(--ink);
+  color: #FFFFFF;
+  border-top: 3pt solid var(--armia-orange);
+  padding: 7.5mm 6.5mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 7mm;
+}
+
+.v1-mh-kicker {
+  font-family: var(--font-display);
+  font-size: 6.8pt;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #FF8E5B;
+}
+
+.v1-mh-year {
+  font-family: var(--font-serif);
+  font-size: 36pt;
+  font-weight: 500;
+  line-height: 0.95;
+  color: #FFFFFF;
+  margin: 1.5mm 0 3.5mm;
+}
+
+.v1-mh-rule {
+  width: 14mm;
+  height: 1.5pt;
+  background: var(--armia-orange);
+  margin-bottom: 4mm;
+}
+
+.v1-mh-lead {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 10pt;
+  line-height: 1.44;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.v1-mh-dl {
+  border-top: 0.5pt solid rgba(255, 255, 255, 0.16);
+  padding-top: 4.5mm;
+}
+
+.v1-mh-dl dt {
+  font-family: var(--font-display);
+  font-size: 6.3pt;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #FF8E5B;
+  margin-top: 3.8mm;
+}
+
+.v1-mh-dl dt:first-child {
+  margin-top: 0;
+}
+
+.v1-mh-dl dd {
+  font-size: 7.7pt;
+  line-height: 1.46;
+  color: rgba(255, 255, 255, 0.78);
+  margin-top: 0.8mm;
+}
+
+.v1-mh-foot {
+  border-top: 0.5pt solid rgba(255, 255, 255, 0.16);
+  padding-top: 4.5mm;
+  margin-top: auto;
+}
+
+.v1-mh-logo {
+  width: 31mm;
+  height: auto;
+  margin-bottom: 2.2mm;
+}
+
+.v1-mh-url {
+  font-family: var(--font-display);
+  font-size: 6.8pt;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.56);
+}
+
+.v1-index {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 0;
+}
+
+.v1-index-head {
+  padding-bottom: 3.5mm;
+  border-bottom: 1.2pt solid var(--ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.v1-index-head h2 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 32pt;
+  line-height: 0.96;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.v1-index-edition {
+  font-family: var(--font-display);
+  font-size: 6.8pt;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.v1-toc-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 4.2mm;
+  margin: 4mm 0;
+}
+
+.v1-toc-sec-label {
+  font-family: var(--font-display);
+  font-size: 6.8pt;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--armia-orange);
+  padding-bottom: 1.4mm;
+  border-bottom: 0.6pt solid var(--rule-strong);
+  margin-bottom: 0.6mm;
+}
+
+.v1-toc-row {
+  display: grid;
+  grid-template-columns: 14.5mm 1fr;
+  gap: 2.5mm;
+  padding: 2mm 0;
+  border-bottom: 0.5pt solid var(--rule);
+  align-items: baseline;
+}
+
+.v1-toc-row:last-child {
+  border-bottom: none;
+}
+
+.v1-toc-pg {
+  font-family: var(--font-serif);
+  font-size: 11.5pt;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.v1-toc-name {
+  font-family: var(--font-serif);
+  font-size: 11pt;
+  font-weight: 500;
+  line-height: 1.18;
+  color: var(--ink);
+}
+
+.v1-toc-sub {
+  font-size: 7.4pt;
+  line-height: 1.38;
+  color: var(--muted);
+  margin-top: 0.6mm;
+}
+
+.v1-toc-feature {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 4.5mm;
+  align-items: stretch;
+  padding-top: 3.5mm;
+  border-top: 0.75pt solid var(--rule-strong);
+}
+
+.v1-toc-feature-photo {
+  height: 30mm;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.v1-toc-feature-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 32%;
+  transform: scale(1.09);
+  transform-origin: center 26%;
+}
+
+.v1-toc-feature-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.v1-toc-feature-copy h4 {
+  font-family: var(--font-serif);
+  font-size: 10.5pt;
+  font-weight: 500;
+  color: var(--ink);
+  margin: 1mm 0 1mm;
+}
+
+.v1-toc-feature-copy p {
+  font-size: 7.3pt;
+  line-height: 1.42;
+  color: var(--ink-soft);
+}
+
+/* ---------- Suggestion 1 · Page 03 (Clean Gallery Leadership Opener) ---------- */
+
+.v1-leader-hero {
+  display: grid;
+  grid-template-columns: 1.42fr 1fr;
+  gap: 9mm;
+  align-items: stretch;
+  padding-bottom: 6mm;
+  margin-bottom: 6mm;
+  border-bottom: 0.75pt solid var(--rule-strong);
+}
+
+.v1-leader-title-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.v1-leader-title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 35pt;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.v1-leader-title em {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.v1-leader-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 13.5pt;
+  line-height: 1.32;
+  color: var(--ink);
+  margin-top: 6mm;
+  padding-top: 4mm;
+  border-top: 1.8pt solid var(--armia-orange);
+}
+
+.v1-leader-portrait-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.v1-leader-photo {
+  width: 100%;
+  height: 63mm;
+  overflow: hidden;
+  background: var(--paper-sand);
+}
+
+.v1-leader-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+}
+
+.v1-leader-byline {
+  padding: 3mm 0 0;
+  border-top: 1.5pt solid var(--ink);
+  margin-top: 2.5mm;
+}
+
+.v1-leader-byline strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 8.5pt;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.v1-leader-byline span {
+  display: block;
+  font-size: 7.4pt;
+  color: var(--muted);
+  margin-top: 0.5mm;
+}
+
+.v1-letter-cols {
+  column-count: 2;
+  column-gap: 9.5mm;
+  font-size: 9.4pt;
+  line-height: 1.70;
+  color: var(--ink-body);
+}
+
+.v1-letter-cols p + p {
+  margin-top: 3.4mm;
+}
+
+.v1-leader-sign-row {
+  margin-top: auto;
+  padding-top: 5mm;
+  border-top: 0.75pt solid var(--rule-strong);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6mm;
+}
+
+.v1-sign-name {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 20pt;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.v1-sign-role {
+  font-family: var(--font-display);
+  font-size: 7pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-left: 3.5mm;
+}
+
+.v1-sign-pillars {
+  font-family: var(--font-display);
+  font-size: 6.8pt;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.v1-sign-pillars span {
+  color: var(--armia-orange);
+  margin: 0 2mm;
+}
+
+
+/* ==========================================================================
+   SUGGESTION 2 — FLUTED ARCHITECTURAL MONOLITH & EXECUTIVE EDITION
+   ========================================================================== */
+
+.v2-cover {
+  background: #131822;
+  color: #FFFFFF;
+}
+
+.v2-cover-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.v2-cover-inner {
+  position: relative;
+  z-index: 5;
+  flex: 1;
+  padding: 15mm 16mm 15mm 18mm;
+  display: flex;
+  flex-direction: column;
+}
+
+.v2-cover-top {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.v2-cover-logo {
+  height: 13.4mm;
+  width: auto;
+}
+
+.v2-cover-hero {
+  margin-top: 38.5mm;
+}
+
+.v2-cover-title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 60pt;
+  line-height: 0.90;
+  letter-spacing: -0.026em;
+  color: #FFFFFF;
+}
+
+.v2-cover-title em {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 56pt;
+  color: #FF8E5B;
+  margin-top: 1.5mm;
+}
+
+.v2-cover-rule {
+  width: 20mm;
+  height: 1.8pt;
+  background: var(--armia-orange);
+  margin: 6mm 0 5mm;
+}
+
+.v2-cover-issue {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 9pt;
+  line-height: 1.2;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+
+.v2-cover-sub {
+  margin-top: 2.2mm;
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: 14.5pt;
+  line-height: 1.36;
+  letter-spacing: -0.008em;
+  color: rgba(240, 243, 248, 0.78);
+}
+
+.v2-cover-footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 8mm;
+  font-family: var(--font-sans);
+  font-size: 8.5pt;
+  font-weight: 400;
+  line-height: 1.52;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.v2-footer-left strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 9pt;
+  letter-spacing: 0.04em;
+  color: #FFFFFF;
+  font-weight: 600;
+  margin-top: 0.8mm;
+}
+
+.v2-footer-right {
+  text-align: right;
+}
+
+.v2-footer-right span {
+  display: block;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.v2-footer-right strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 8.8pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #FF8E5B;
+  margin-top: 0.8mm;
+}
+
+/* ---------- Suggestion 2 · Page 02 (Classic Ruled Directory & Spotlight) ---------- */
+
+.v2-toc-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 4.5mm;
+  border-bottom: 1.5pt solid var(--ink);
+  margin-bottom: 6mm;
+}
+
+.v2-toc-banner h2 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 36pt;
+  line-height: 0.94;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.v2-toc-year-block {
+  text-align: right;
+}
+
+.v2-toc-year-num {
+  font-family: var(--font-serif);
+  font-size: 32pt;
+  font-weight: 400;
+  line-height: 0.88;
+  color: #C7BFB3;
+  letter-spacing: -0.02em;
+}
+
+.v2-toc-year-sub {
+  font-family: var(--font-display);
+  font-size: 6.5pt;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 1.5mm;
+}
+
+.v2-toc-grid {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 9mm;
+  flex: 1;
+  min-height: 0;
+}
+
+.v2-dir-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 0;
+}
+
+.v2-dir-group + .v2-dir-group {
+  margin-top: 3mm;
+}
+
+.v2-dir-group-title {
+  font-family: var(--font-display);
+  font-size: 7pt;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--armia-orange);
+  padding-bottom: 1.5mm;
+  border-bottom: 0.75pt solid var(--rule-strong);
+  margin-bottom: 1mm;
+}
+
+.v2-dir-item {
+  display: grid;
+  grid-template-columns: 10.5mm 1fr;
+  gap: 3mm;
+  padding: 2.2mm 0;
+  border-bottom: 0.5pt solid var(--rule);
+  align-items: baseline;
+}
+
+.v2-dir-item:last-child {
+  border-bottom: none;
+}
+
+.v2-dir-num {
+  font-family: var(--font-serif);
+  font-size: 13pt;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--armia-orange);
+}
+
+.v2-dir-title {
+  font-family: var(--font-serif);
+  font-size: 11.4pt;
+  font-weight: 500;
+  line-height: 1.18;
+  color: var(--ink);
+}
+
+.v2-dir-desc {
+  font-size: 7.4pt;
+  line-height: 1.4;
+  color: var(--muted);
+  margin-top: 0.7mm;
+}
+
+.v2-spotlight-aside {
+  background: var(--paper-sand);
+  padding: 5.5mm;
+  border-top: 2.5pt solid var(--ink);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.v2-spot-photo {
+  width: 100%;
+  height: 58mm;
+  overflow: hidden;
+  background: var(--ink);
+  margin-top: 2.5mm;
+}
+
+.v2-spot-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+  transform: scale(1.13);
+  transform-origin: center 84%;
+}
+
+.v2-spot-caption {
+  font-size: 7.2pt;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  padding: 2.8mm 0 4mm;
+  border-bottom: 0.6pt solid var(--rule-strong);
+}
+
+.v2-spot-caption strong {
+  color: var(--ink);
+}
+
+.v2-aside-dl dt {
+  font-family: var(--font-display);
+  font-size: 6.4pt;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--armia-orange);
+  margin-top: 3.5mm;
+}
+
+.v2-aside-dl dt:first-child {
+  margin-top: 0;
+}
+
+.v2-aside-dl dd {
+  font-size: 7.6pt;
+  line-height: 1.44;
+  color: var(--ink-body);
+  margin-top: 0.6mm;
+}
+
+.v2-aside-brand {
+  padding-top: 4mm;
+  border-top: 0.6pt solid var(--rule-strong);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.v2-aside-brand img {
+  width: 28mm;
+  height: auto;
+}
+
+.v2-aside-brand span {
+  font-family: var(--font-display);
+  font-size: 6.5pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---------- Suggestion 2 · Page 03 (HBR Dark Header + Crisp White Columns) ---------- */
+
+.v2-leader-page {
+  background: var(--white);
+}
+
+.v2-leader-topband {
+  background: var(--ink);
+  color: #FFFFFF;
+  padding: 12mm 15mm 8mm;
+  border-bottom: 3pt solid var(--armia-orange);
+  flex-shrink: 0;
+}
+
+.v2-leader-topband .running-head {
+  border-bottom-color: rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.56);
+  margin-bottom: 5.5mm;
+}
+
+.v2-leader-topband .running-head .rh-brand {
+  color: #FFFFFF;
+}
+
+.v2-leader-hero-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 0.85fr;
+  gap: 9mm;
+  align-items: end;
+}
+
+.v2-leader-title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 34pt;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  color: #FFFFFF;
+}
+
+.v2-leader-title em {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  color: #EFE9E0;
+}
+
+.v2-leader-rule {
+  width: 18mm;
+  height: 1.5pt;
+  background: var(--armia-orange);
+  margin: 4.5mm 0 3.5mm;
+}
+
+.v2-leader-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 12.8pt;
+  line-height: 1.34;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.v2-leader-figure {
+  display: flex;
+  flex-direction: column;
+}
+
+.v2-leader-photo {
+  width: 100%;
+  height: 59mm;
+  overflow: hidden;
+  border: 0.6pt solid rgba(255, 255, 255, 0.22);
+  background: #0F131A;
+}
+
+.v2-leader-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+}
+
+.v2-leader-cap {
+  padding-top: 2.5mm;
+}
+
+.v2-leader-cap strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 8.5pt;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+
+.v2-leader-cap span {
+  display: block;
+  font-size: 7.2pt;
+  color: #FF8E5B;
+  margin-top: 0.4mm;
+}
+
+.v2-leader-body {
+  flex: 1;
+  padding: 9mm 15mm 12mm;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.v2-letter-cols {
+  column-count: 2;
+  column-gap: 10mm;
+  column-rule: 0.5pt solid var(--rule);
+  font-size: 9.35pt;
+  line-height: 1.69;
+  color: var(--ink-body);
+}
+
+.v2-letter-cols p + p {
+  margin-top: 3.2mm;
+}
+
+.v2-leader-sign-row {
+  margin-top: auto;
+  padding-top: 4.5mm;
+  border-top: 0.75pt solid var(--rule-strong);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 3.5mm;
+}

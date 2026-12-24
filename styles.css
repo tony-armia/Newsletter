@@ -38,6 +38,14 @@
   --margin-x: 14mm;
   --margin-top: 13mm;
   --margin-bot: 12mm;
+
+  /* Consistent Spacing & Accent Rhythm */
+  --gap-xs: 2mm;
+  --gap-sm: 3.5mm;
+  --gap-md: 5.5mm;
+  --gap-lg: 7mm;
+  --card-pad: 5mm;
+  --accent-bar-w: 3.2mm;
 }
 
 /* ---------- Reset & Base ---------- */
@@ -59,7 +67,7 @@ body {
   color: var(--ink-body);
   background: #23272F;
   line-height: 1.48;
-  padding-top: 64px;
+  padding-top: 80px;
   padding-bottom: 48px;
 }
 
@@ -145,6 +153,10 @@ a {
   gap: 6px;
 }
 
+.tb-btn--group-start {
+  margin-left: 10px;
+}
+
 .tb-btn:hover {
   background: rgba(255, 255, 255, 0.16);
 }
@@ -196,8 +208,7 @@ body.spread-mode .magazine {
   display: grid;
   grid-template-columns: repeat(2, var(--page-w));
   justify-content: center;
-  gap: 6px 0;
-  row-gap: 28px;
+  gap: 28px 0;
   padding: 0 24px;
 }
 
@@ -351,12 +362,13 @@ body.spread-mode .page {
 .kicker--rose { color: var(--rose-editorial); }
 .kicker--ink { color: var(--ink); }
 .kicker--white { color: #FFFFFF; }
+.kicker--accent { color: #FF8E5B; }
 
 .headline-xl {
   font-family: var(--font-serif);
   font-weight: 500;
   font-size: 38pt;
-  line-height: 0.96;
+  line-height: 1.02;
   letter-spacing: -0.025em;
   color: var(--ink);
 }
@@ -365,7 +377,7 @@ body.spread-mode .page {
   font-family: var(--font-serif);
   font-weight: 500;
   font-size: 29pt;
-  line-height: 1.02;
+  line-height: 1.04;
   letter-spacing: -0.02em;
   color: var(--ink);
 }
@@ -388,10 +400,17 @@ body.spread-mode .page {
 
 .deck {
   font-family: var(--font-serif);
-  font-size: 11.5pt;
-  line-height: 1.42;
+  font-size: 10.8pt;
+  line-height: 1.44;
   color: var(--ink-soft);
   font-weight: 400;
+  margin-top: 3mm;
+}
+
+.deck--compact {
+  margin-top: 2.2mm;
+  font-size: 9.8pt;
+  line-height: 1.42;
 }
 
 .body-copy {
@@ -408,9 +427,9 @@ body.spread-mode .page {
 .caption {
   font-family: var(--font-sans);
   font-size: 6.9pt;
-  line-height: 1.4;
+  line-height: 1.42;
   color: var(--muted);
-  margin-top: 1.8mm;
+  margin-top: 2mm;
 }
 
 .caption strong {
@@ -528,7 +547,7 @@ body.spread-mode .page {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 13mm 14mm 12mm;
+  padding: var(--margin-top) var(--margin-x) var(--margin-bot);
 }
 
 .cover-topbar {
@@ -536,7 +555,7 @@ body.spread-mode .page {
   align-items: center;
   justify-content: space-between;
   border-bottom: 0.75pt solid rgba(255, 255, 255, 0.42);
-  padding-bottom: 3mm;
+  padding-bottom: 3.5mm;
   font-family: var(--font-display);
   font-size: 7.2pt;
   letter-spacing: 0.16em;
@@ -551,7 +570,7 @@ body.spread-mode .page {
 }
 
 .cover-masthead {
-  margin-top: 5mm;
+  margin-top: 6mm;
 }
 
 .cover-masthead .eyebrow {
@@ -560,7 +579,7 @@ body.spread-mode .page {
   letter-spacing: 0.34em;
   text-transform: uppercase;
   color: #FF8E5B;
-  margin-bottom: 1.5mm;
+  margin-bottom: 4mm;
   font-weight: 600;
 }
 
@@ -568,7 +587,7 @@ body.spread-mode .page {
   font-family: var(--font-serif);
   font-weight: 500;
   font-size: 56pt;
-  line-height: 0.87;
+  line-height: 0.96;
   letter-spacing: -0.03em;
   color: #FFFFFF;
 }
@@ -578,6 +597,8 @@ body.spread-mode .page {
   font-style: italic;
   font-weight: 400;
   font-size: 50pt;
+  line-height: 1.02;
+  margin-top: 1.5mm;
   letter-spacing: -0.02em;
 }
 
@@ -587,7 +608,7 @@ body.spread-mode .page {
   gap: 10mm;
   align-items: end;
   border-top: 0.75pt solid rgba(255, 255, 255, 0.38);
-  padding-top: 5mm;
+  padding-top: 5.5mm;
 }
 
 .cover-feature-tag {
@@ -603,15 +624,15 @@ body.spread-mode .page {
 .cover-feature-title {
   font-family: var(--font-serif);
   font-size: 21pt;
-  line-height: 1.06;
+  line-height: 1.08;
   font-weight: 400;
   color: #FFFFFF;
-  margin-bottom: 2mm;
+  margin-bottom: 2.5mm;
 }
 
 .cover-feature-sub {
   font-size: 8pt;
-  line-height: 1.42;
+  line-height: 1.44;
   color: rgba(255, 255, 255, 0.82);
   max-width: 90mm;
 }
@@ -626,14 +647,19 @@ body.spread-mode .page {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  padding: 1.5mm 0;
+  padding: 1.8mm 0;
   border-bottom: 0.5pt solid rgba(255, 255, 255, 0.16);
   font-size: 7.5pt;
   color: rgba(255, 255, 255, 0.9);
 }
 
+.cover-teasers li:first-child {
+  padding-top: 0;
+}
+
 .cover-teasers li:last-child {
   border-bottom: none;
+  padding-bottom: 0;
 }
 
 .cover-teasers .ct-num {
@@ -649,7 +675,7 @@ body.spread-mode .page {
   top: 0;
   left: 0;
   right: 0;
-  height: 2.2mm;
+  height: 2.5mm;
   background: var(--armia-orange);
   z-index: 4;
 }
@@ -664,7 +690,7 @@ body.spread-mode .page {
   flex: 1;
   min-height: 0;
   overflow: hidden;
-  padding-bottom: 2.5mm;
+  padding-bottom: 5.5mm;
 }
 
 .toc-sidebar {
@@ -678,7 +704,7 @@ body.spread-mode .page {
 .toc-logo {
   width: 38mm;
   height: auto;
-  margin-bottom: 6mm;
+  margin-bottom: 5.5mm;
 }
 
 .toc-masthead-block {
@@ -694,8 +720,12 @@ body.spread-mode .page {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--armia-orange);
-  margin-top: 4mm;
+  margin-top: 4.5mm;
   margin-bottom: 0.8mm;
+}
+
+.toc-masthead-block dt:first-child {
+  margin-top: 0;
 }
 
 .toc-masthead-block dd {
@@ -705,7 +735,7 @@ body.spread-mode .page {
 
 .toc-edition-badge {
   border-top: 1.5pt solid var(--ink);
-  padding-top: 3mm;
+  padding-top: 3.5mm;
   font-family: var(--font-display);
   font-size: 7pt;
   letter-spacing: 0.12em;
@@ -727,20 +757,25 @@ body.spread-mode .page {
   min-height: 0;
 }
 
+.toc-main .headline-xl {
+  font-size: 32pt;
+  margin-bottom: 0;
+}
+
 .toc-group {
-  margin-top: 3.3mm;
+  margin-top: 3mm;
 }
 
 .toc-group-title {
   font-family: var(--font-display);
-  font-size: 6.5pt;
+  font-size: 6.4pt;
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--armia-orange);
-  padding-bottom: 1.2mm;
+  padding-bottom: 1.1mm;
   border-bottom: 1pt solid var(--ink);
-  margin-bottom: 1mm;
+  margin-bottom: 0;
 }
 
 .toc-list {
@@ -751,52 +786,61 @@ body.spread-mode .page {
   display: grid;
   grid-template-columns: 10mm 1fr;
   gap: 2.5mm;
-  padding: 1.55mm 0;
+  padding: 1.45mm 0 1.4mm;
   border-bottom: 0.5pt solid var(--rule);
   align-items: baseline;
 }
 
 .toc-item:last-child {
   border-bottom: none;
+  padding-bottom: 0.2mm;
 }
 
 .toc-item .ti-num {
   font-family: var(--font-serif);
-  font-size: 13pt;
+  font-size: 11.8pt;
   font-weight: 500;
   color: var(--ink);
-  line-height: 1;
+  line-height: 1.15;
   font-variant-numeric: tabular-nums;
 }
 
 .toc-item .ti-title {
   font-family: var(--font-serif);
-  font-size: 10.8pt;
+  font-size: 10.2pt;
   font-weight: 500;
   color: var(--ink);
   line-height: 1.15;
 }
 
 .toc-item .ti-desc {
-  font-size: 6.9pt;
+  font-size: 6.7pt;
   color: var(--muted);
-  margin-top: 0.45mm;
-  line-height: 1.32;
+  margin-top: 0.4mm;
+  line-height: 1.3;
 }
 
 .toc-preview-strip {
   margin-top: auto;
-  padding-top: 3.5mm;
-  padding-bottom: 2.5mm;
+  padding-top: 3.2mm;
+  border-top: 0.6pt solid var(--rule);
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 2.8mm;
+  gap: 3.5mm;
 }
 
 .toc-thumb {
-  height: 22mm;
+  height: 18.5mm;
   overflow: hidden;
   border: 0.5pt solid var(--rule);
+}
+
+.toc-thumb--top-white {
+  background: #FFFFFF;
+}
+
+.toc-thumb--top-white img {
+  object-position: center top;
 }
 
 .toc-thumb img {
@@ -812,12 +856,16 @@ body.spread-mode .page {
   position: relative;
 }
 
+.page-leader .page-inner {
+  padding-left: calc(var(--margin-x) + var(--accent-bar-w));
+}
+
 .leader-accent-edge {
   position: absolute;
   top: 0;
   bottom: 0;
   left: 0;
-  width: 3.5mm;
+  width: var(--accent-bar-w);
   background: var(--ink);
   z-index: 3;
 }
@@ -828,77 +876,126 @@ body.spread-mode .page {
   top: 0;
   left: 0;
   right: 0;
-  height: 62mm;
+  height: 78.5mm;
   background: var(--armia-orange);
 }
 
 .leader-header {
   display: grid;
-  grid-template-columns: 1fr 48mm;
+  grid-template-columns: 1fr 44mm;
   gap: 8mm;
   align-items: end;
-  padding-bottom: 6mm;
+  padding-bottom: 4.8mm;
   border-bottom: 0.75pt solid var(--rule-strong);
-  margin-bottom: 7mm;
+  margin-bottom: 5mm;
 }
 
-.leader-monogram-card {
+.leader-profile-card {
   background: var(--ink);
   color: #FFFFFF;
-  padding: 6mm 5.5mm;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  height: 46mm;
+  overflow: hidden;
 }
 
-.leader-monogram {
-  font-family: var(--font-serif);
-  font-size: 46pt;
-  font-style: italic;
-  line-height: 0.78;
-  color: var(--armia-orange);
+.leader-photo {
+  width: 100%;
+  aspect-ratio: 1 / 0.88;
+  overflow: hidden;
+  background: #1E2430;
+}
+
+.leader-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 14%;
 }
 
 .leader-byline {
-  border-top: 0.5pt solid rgba(255, 255, 255, 0.25);
-  padding-top: 2.5mm;
+  border-top: 2pt solid var(--armia-orange);
+  padding: 2.8mm 3.5mm 3mm;
 }
 
 .leader-byline strong {
   display: block;
   font-family: var(--font-display);
-  font-size: 9pt;
+  font-size: 8.5pt;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #FFFFFF;
 }
 
 .leader-byline span {
-  font-size: 7.2pt;
-  color: rgba(255, 255, 255, 0.72);
+  font-size: 6.9pt;
+  line-height: 1.35;
+  color: rgba(255, 255, 255, 0.74);
   display: block;
   margin-top: 0.5mm;
 }
 
+.page-leader .pull-quote {
+  margin-bottom: 5mm;
+  padding: 3.8mm 0;
+}
+
 .leader-columns {
   column-count: 2;
-  column-gap: 9mm;
+  column-gap: 8.5mm;
   font-family: var(--font-sans);
   font-size: 8.8pt;
-  line-height: 1.62;
+  line-height: 1.6;
   color: var(--ink-body);
   text-align: left;
 }
 
 .leader-columns p {
-  margin-bottom: 3.4mm;
+  margin-bottom: 3.2mm;
   break-inside: avoid;
 }
 
+.leader-columns p:last-child {
+  margin-bottom: 0;
+}
+
+.leader-principles {
+  margin-top: 5.5mm;
+  background: var(--paper);
+  border-left: 2.5pt solid var(--armia-orange);
+  padding: 4.5mm 5.5mm;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5.5mm;
+}
+
+.lp-label {
+  font-family: var(--font-display);
+  font-size: 6.5pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--armia-orange);
+  font-weight: 600;
+  margin-bottom: 1mm;
+}
+
+.lp-title {
+  font-family: var(--font-serif);
+  font-size: 12pt;
+  color: var(--ink);
+  line-height: 1.15;
+}
+
+.lp-desc {
+  font-size: 7pt;
+  color: var(--muted);
+  margin-top: 1mm;
+  line-height: 1.42;
+}
+
 .leader-signoff {
-  margin-top: 7mm;
-  padding-top: 5mm;
+  margin-top: auto;
+  margin-bottom: 5.5mm;
+  padding-top: 4.5mm;
   border-top: 0.6pt solid var(--rule);
   display: flex;
   justify-content: space-between;
@@ -922,12 +1019,12 @@ body.spread-mode .page {
   margin-top: 1.5mm;
 }
 
-.leader-note {
-  max-width: 72mm;
-  font-size: 6.9pt;
-  line-height: 1.45;
+.leader-sig-edition {
+  font-family: var(--font-display);
+  font-size: 7pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
   color: var(--muted);
-  text-align: right;
 }
 
 /* ==========================================================================
@@ -958,18 +1055,18 @@ body.spread-mode .page {
 .recog-top {
   position: relative;
   z-index: 2;
-  margin-top: 16mm;
+  margin-top: 14mm;
   max-width: 145mm;
 }
 
 .recog-top h2 {
   font-family: var(--font-serif);
   font-size: 48pt;
-  line-height: 0.96;
+  line-height: 1.02;
   font-weight: 400;
   color: #FFFFFF;
   letter-spacing: -0.025em;
-  margin-top: 4mm;
+  margin-top: 3.5mm;
 }
 
 .recog-top h2 em {
@@ -982,7 +1079,7 @@ body.spread-mode .page {
   font-size: 12pt;
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.78);
-  margin-top: 7mm;
+  margin-top: 6mm;
   max-width: 124mm;
 }
 
@@ -994,19 +1091,15 @@ body.spread-mode .page {
   gap: 8mm;
   border-top: 1pt solid rgba(255, 255, 255, 0.28);
   border-bottom: 0.6pt solid rgba(255, 255, 255, 0.18);
-  padding: 7mm 0;
+  padding: 8mm 0;
 }
 
-.recog-stat-num {
+.recog-q-title {
   font-family: var(--font-serif);
-  font-size: 40pt;
-  line-height: 0.95;
+  font-size: 21pt;
+  line-height: 1.05;
   color: #FFFFFF;
   font-weight: 400;
-}
-
-.recog-stat-num span {
-  color: var(--armia-orange);
 }
 
 .recog-stat-label {
@@ -1015,23 +1108,25 @@ body.spread-mode .page {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: #FF8E5B;
-  margin-top: 2mm;
+  margin-top: 1.5mm;
 }
 
 .recog-stat-sub {
-  font-size: 7.5pt;
-  color: rgba(255, 255, 255, 0.65);
-  margin-top: 1mm;
-  line-height: 1.4;
+  font-size: 7.8pt;
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 2.5mm;
+  line-height: 1.48;
 }
 
 .recog-bottom-index {
   position: relative;
   z-index: 2;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8mm;
   margin-bottom: 6mm;
+  padding-top: 2mm;
 }
 
 .recog-col-title {
@@ -1039,8 +1134,9 @@ body.spread-mode .page {
   font-size: 6.8pt;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.5);
-  margin-bottom: 2.5mm;
+  color: rgba(255, 255, 255, 0.56);
+  margin-bottom: 0;
+  white-space: nowrap;
 }
 
 .recog-team-list {
@@ -1048,7 +1144,7 @@ body.spread-mode .page {
   flex-wrap: wrap;
   gap: 2mm 5mm;
   font-family: var(--font-serif);
-  font-size: 13pt;
+  font-size: 13.5pt;
   color: #FFFFFF;
 }
 
@@ -1070,9 +1166,9 @@ body.spread-mode .page {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  padding-bottom: 4.5mm;
+  padding-bottom: 4.2mm;
   border-bottom: 1.2pt solid var(--ink);
-  margin-bottom: 6.5mm;
+  margin-bottom: 6mm;
   position: relative;
 }
 
@@ -1130,8 +1226,8 @@ body.spread-mode .page {
 
 .awardee-meta {
   border-top: 1pt solid var(--ink);
-  margin-top: 2.3mm;
-  padding-top: 1.8mm;
+  margin-top: 2.4mm;
+  padding-top: 2mm;
 }
 
 .awardee-name {
@@ -1185,17 +1281,27 @@ body.spread-mode .page {
 
 .q1-bottom-band {
   margin-top: 8.5mm;
-  padding-top: 6.5mm;
+  padding-top: 7.5mm;
+  margin-bottom: auto;
   border-top: 0.75pt solid var(--rule-strong);
   display: grid;
   grid-template-columns: 0.92fr 1.68fr;
-  gap: 7mm;
+  gap: 6.5mm;
   align-items: stretch;
+}
+
+.q1-bottom-band > .awardee .awardee-photo {
+  aspect-ratio: 4 / 4.6;
+  height: auto;
+}
+
+.q1-bottom-band > .awardee .awardee-name {
+  font-size: 12.5pt;
 }
 
 .q1-support-box {
   background: var(--paper-sand);
-  padding: 5.5mm 6mm 5.5mm;
+  padding: 5.5mm 6mm;
   border-left: 2.5pt solid var(--armia-orange);
   display: flex;
   flex-direction: column;
@@ -1209,7 +1315,7 @@ body.spread-mode .page {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--ink);
-  margin-bottom: 4mm;
+  margin-bottom: 3.5mm;
   display: flex;
   justify-content: space-between;
 }
@@ -1224,8 +1330,16 @@ body.spread-mode .page {
   gap: 5.5mm;
 }
 
+.q1-support-duo .awardee-name {
+  font-size: 11pt;
+}
+
+.q1-support-caption {
+  margin-top: 3mm;
+}
+
 .q1-support-duo .awardee-photo {
-  aspect-ratio: 1 / 1.02;
+  aspect-ratio: 1 / 1.07;
   height: auto;
   background: #FFFFFF;
   border: 0.5pt solid var(--rule);
@@ -1243,47 +1357,30 @@ body.spread-mode .page {
 }
 
 .q2-grid-top .awardee-photo {
-  aspect-ratio: 4 / 4.4;
-}
-
-.q2-team-note {
-  margin: 5.5mm 0 5.5mm;
-  padding: 3.2mm 4.5mm;
-  background: var(--white);
-  border-left: 2.5pt solid var(--ink);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 6mm;
-  font-size: 7.4pt;
-  color: var(--ink-soft);
-}
-
-.q2-team-note strong {
-  font-family: var(--font-display);
-  font-size: 6.8pt;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--armia-orange);
+  aspect-ratio: 4 / 4.65;
 }
 
 .q2-grid-bot {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 5mm 6.5mm;
+  gap: 6.5mm 7mm;
+  margin-top: 7.5mm;
+  margin-bottom: auto;
+  padding-top: 7mm;
+  border-top: 0.75pt solid var(--rule-strong);
 }
 
 .q2-grid-bot .awardee {
   display: grid;
-  grid-template-columns: 36mm 1fr;
-  gap: 4mm;
-  align-items: end;
-  padding-bottom: 3.5mm;
+  grid-template-columns: 38mm 1fr;
+  gap: 4.5mm;
+  align-items: center;
+  padding-bottom: 4.5mm;
   border-bottom: 0.5pt solid var(--rule);
 }
 
 .q2-grid-bot .awardee-photo {
-  aspect-ratio: 1 / 1.06;
+  aspect-ratio: 1 / 1.08;
 }
 
 .q2-grid-bot .awardee-meta {
@@ -1293,12 +1390,16 @@ body.spread-mode .page {
 }
 
 /* Q3 Layout — Split left orange accent, 2 SupportPRO featured + 3+2 lower */
+.page-q3 .page-inner {
+  padding-left: calc(var(--margin-x) + var(--accent-bar-w));
+}
+
 .q3-accent-bar {
   position: absolute;
   top: 0;
   left: 0;
   bottom: 0;
-  width: 2.8mm;
+  width: var(--accent-bar-w);
   background: var(--armia-orange);
   z-index: 3;
 }
@@ -1308,17 +1409,17 @@ body.spread-mode .page {
   grid-template-columns: 1.05fr 1.05fr 0.72fr;
   gap: 5.5mm;
   align-items: stretch;
-  margin-bottom: 6.5mm;
+  margin-bottom: 5.5mm;
 }
 
 .q3-top-row .awardee-photo {
-  aspect-ratio: 4 / 4.25;
+  aspect-ratio: 4 / 3.95;
 }
 
 .q3-callout-panel {
   background: var(--ink);
   color: #FFFFFF;
-  padding: 5.5mm 4.5mm;
+  padding: 5mm;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1336,7 +1437,7 @@ body.spread-mode .page {
 .q3-callout-panel .cp-title {
   font-family: var(--font-serif);
   font-size: 16pt;
-  line-height: 1.1;
+  line-height: 1.12;
   font-style: italic;
   color: #FFFFFF;
   margin-top: 2mm;
@@ -1354,11 +1455,11 @@ body.spread-mode .page {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 5.5mm;
-  margin-bottom: 6mm;
+  margin-bottom: 5.5mm;
 }
 
 .q3-grid-mid .awardee-photo {
-  aspect-ratio: 4 / 4.15;
+  aspect-ratio: 4 / 3.9;
 }
 
 .q3-grid-bot {
@@ -1366,12 +1467,13 @@ body.spread-mode .page {
   grid-template-columns: repeat(2, 1fr);
   gap: 6mm;
   border-top: 0.6pt solid var(--rule);
-  padding-top: 5mm;
+  padding-top: 5.5mm;
+  margin-bottom: 5.5mm;
 }
 
 .q3-grid-bot .awardee {
   display: grid;
-  grid-template-columns: 38mm 1fr;
+  grid-template-columns: 36mm 1fr;
   gap: 4.5mm;
   align-items: center;
 }
@@ -1386,12 +1488,16 @@ body.spread-mode .page {
   padding-top: 2mm;
 }
 
+.q3-grid-bot .awardee-name {
+  font-size: 12.5pt;
+}
+
 /* ==========================================================================
-   PAGE 08 — ONAM AT JYOTHIRMAYA
+   PAGE 08 — ONAM & VISHU AT JYOTHIRMAYA
    ========================================================================== */
 .onam-hero-wrap {
   margin: 0 calc(var(--margin-x) * -1);
-  height: 122mm;
+  height: 102mm;
   overflow: hidden;
   position: relative;
 }
@@ -1405,38 +1511,43 @@ body.spread-mode .page {
 
 .onam-editorial-grid {
   display: grid;
-  grid-template-columns: 1.15fr 1fr;
+  grid-template-columns: 1.12fr 1fr;
   gap: 8mm;
-  margin-top: 6.5mm;
+  margin-top: 6mm;
   align-items: start;
 }
 
-.onam-detail-strip {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 3.5mm;
-  margin-top: 6mm;
+.onam-editorial-grid .deck {
+  font-size: 10pt;
+  line-height: 1.44;
+  margin-top: 2.5mm;
 }
 
-.onam-detail-strip .photo-frame {
-  height: 36mm;
+.onam-editorial-grid .body-copy {
+  font-size: 8.5pt;
+  line-height: 1.56;
 }
 
-/* ==========================================================================
-   PAGE 09 — VISHU & MOMENTS BEYOND THE DESK
-   ========================================================================== */
-.split-feature-top {
+.vishu-band {
+  margin-top: auto;
+  margin-bottom: 5.5mm;
+  padding-top: 5.5mm;
+  border-top: 0.75pt solid var(--rule-strong);
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-columns: 1.18fr 0.82fr;
   gap: 7mm;
-  padding-bottom: 6.5mm;
-  border-bottom: 0.75pt solid var(--rule-strong);
   align-items: center;
+}
+
+.vishu-band .body-copy {
+  margin-top: 2.5mm;
+  font-size: 8.3pt;
+  line-height: 1.52;
 }
 
 .vishu-frame {
   background: var(--white);
-  padding: 2.5mm;
+  padding: 2mm;
   border: 0.6pt solid var(--rule);
 }
 
@@ -1446,51 +1557,317 @@ body.spread-mode .page {
   display: block;
 }
 
-.milestone-section {
-  margin-top: 7mm;
+/* ==========================================================================
+   PAGE 13 — LIFE OUTSIDE WORK (MOMENTS BEYOND THE DESK)
+   ========================================================================== */
+.milestone-section--full {
+  margin-top: 0;
+  margin-bottom: 5.5mm;
   flex: 1;
   display: flex;
   flex-direction: column;
   min-height: 0;
 }
 
-.milestone-photo-wrap {
+.milestone-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 6mm;
+}
+
+.milestone-header--ruled {
+  padding-bottom: 5mm;
+  border-bottom: 0.75pt solid var(--rule-strong);
+}
+
+.milestone-header--ruled .deck {
+  max-width: 132mm;
+  margin-top: 2.5mm;
+  font-size: 10.2pt;
+}
+
+.milestone-tag {
+  font-family: var(--font-display);
+  font-size: 7pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-bottom: 1.5mm;
+  white-space: nowrap;
+}
+
+.spotlight-stack--spacious {
+  margin-top: 6mm;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7.5mm;
+}
+
+.spotlight-card {
+  display: grid;
+  grid-template-columns: 108mm 1fr;
+  gap: 7.5mm;
+  align-items: center;
+}
+
+.spotlight-card--reverse {
+  grid-template-columns: 1fr 114mm;
+  padding-top: 7.5mm;
+  border-top: 0.6pt solid var(--rule);
+}
+
+.spotlight-photo {
   width: 100%;
-  height: 118mm;
   overflow: hidden;
-  margin-top: 4mm;
   background: #E2DDD6;
 }
 
-.milestone-photo-wrap img {
+.spotlight-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 26%;
+  object-position: center center;
 }
 
-.milestone-caption-row {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  gap: 8mm;
-  margin-top: 3.5mm;
-  align-items: start;
+.spotlight-photo--4x3 {
+  aspect-ratio: 4 / 3;
+}
+
+.spotlight-photo--4x3 img {
+  object-position: center 22%;
+}
+
+.spotlight-photo--16x9 {
+  aspect-ratio: 16 / 9;
+}
+
+.spotlight-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.spotlight-kicker {
+  font-family: var(--font-display);
+  font-size: 6.5pt;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--armia-orange);
+  margin-bottom: 1.5mm;
+}
+
+.milestone-title {
+  font-family: var(--font-serif);
+  font-size: 16pt;
+  color: var(--ink);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.spotlight-copy {
+  margin-top: 3mm;
+  font-size: 8.5pt;
+  line-height: 1.58;
+  color: var(--ink-body);
+}
+
+.milestone-quote {
+  margin-top: 4.5mm;
+  border-left: 1.5pt solid var(--armia-orange);
+  padding-left: 4mm;
+}
+
+.milestone-quote p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 10.2pt;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.spotlight-meta {
+  margin-top: 4.5mm;
+  padding-top: 2.5mm;
+  border-top: 0.5pt solid var(--rule);
+  font-family: var(--font-display);
+  font-size: 6.8pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.spotlight-media {
+  margin: 0;
 }
 
 /* ==========================================================================
-   PAGE 10 — INTERNATIONAL WOMEN'S DAY
+   PAGES 10–11 — CHRISTMAS CELEBRATION SPREAD
+   ========================================================================== */
+.xmas-hero-wrap {
+  margin: 0 calc(var(--margin-x) * -1);
+  height: 108mm;
+  overflow: hidden;
+  position: relative;
+}
+
+.xmas-hero-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
+
+.xmas-body-grid {
+  margin-top: 7mm;
+  margin-bottom: 5.5mm;
+  display: grid;
+  grid-template-columns: 1.18fr 0.82fr;
+  gap: 8mm;
+  flex: 1;
+  min-height: 0;
+  align-items: center;
+}
+
+.xmas-story {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-self: stretch;
+  padding: 1mm 0;
+}
+
+.xmas-copy {
+  margin-top: 4mm;
+}
+
+.xmas-quote {
+  margin-top: 4mm;
+  border-left: 2pt solid var(--armia-orange);
+  padding-left: 4.5mm;
+}
+
+.xmas-quote p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 10.5pt;
+  line-height: 1.38;
+  color: var(--ink);
+}
+
+.xmas-cake-fig {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.xmas-cake-frame {
+  width: 100%;
+  aspect-ratio: 9 / 14.5;
+  overflow: hidden;
+  background: #EAE4DC;
+}
+
+.xmas-cake-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 52%;
+}
+
+.xmas-gallery-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 8mm;
+  padding-bottom: 5mm;
+  border-bottom: 0.6pt solid var(--rule-light);
+  margin-bottom: 6mm;
+}
+
+.xmas-gallery-title {
+  color: #FFFFFF;
+}
+
+.xmas-gallery-title em {
+  color: #FF8E5B;
+}
+
+.xmas-gallery-sub {
+  max-width: 78mm;
+  text-align: right;
+  font-size: 7.8pt;
+  line-height: 1.48;
+  color: rgba(255, 255, 255, 0.72);
+  padding-bottom: 0.8mm;
+}
+
+.xmas-collage-frame {
+  width: 100%;
+  max-width: 170mm;
+  aspect-ratio: 1 / 1;
+  margin: auto;
+  padding: 2.5mm;
+  background: #FFFFFF;
+  border: 0.75pt solid rgba(255, 255, 255, 0.22);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.xmas-collage-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.xmas-gallery-caption {
+  margin-top: 3.5mm;
+  margin-bottom: 5.5mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6mm;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.xmas-gallery-caption strong {
+  color: #FFFFFF;
+}
+
+.xmas-gallery-tag {
+  color: #FF8E5B;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   PAGE 12 — INTERNATIONAL WOMEN'S DAY
    ========================================================================== */
 .wd-header {
   display: grid;
-  grid-template-columns: 1fr 78mm;
+  grid-template-columns: 1fr 72mm;
   gap: 6mm;
   align-items: center;
-  margin-bottom: 5.5mm;
+  padding-bottom: 5.5mm;
+  border-bottom: 0.75pt solid rgba(166, 54, 70, 0.25);
+  margin-bottom: 6mm;
+}
+
+.wd-header .headline-lg em {
+  color: var(--rose-editorial);
+}
+
+.wd-header .body-copy {
+  margin-top: 3.2mm;
 }
 
 .wd-mosaic-box {
-  background: #FCF7F5;
-  padding: 2.5mm;
+  background: #FFFFFF;
+  padding: 2mm;
   border: 0.6pt solid rgba(166, 54, 70, 0.22);
 }
 
@@ -1500,40 +1877,15 @@ body.spread-mode .page {
   display: block;
 }
 
-.wd-quote-band {
-  background: var(--rose-editorial);
-  color: #FFFFFF;
-  padding: 4.2mm 6mm;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 6mm;
-  margin-bottom: 5.5mm;
-}
-
-.wd-quote-band p {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 14.5pt;
-  line-height: 1.15;
-}
-
-.wd-quote-band span {
-  font-family: var(--font-display);
-  font-size: 6.6pt;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  opacity: 0.88;
-}
-
 .wd-collage-frame {
-  flex: 1;
-  min-height: 0;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  max-height: 152mm;
+  margin: auto 0;
   overflow: hidden;
   border: 0.6pt solid rgba(166, 54, 70, 0.18);
   background: #FFFFFF;
-  padding: 2.5mm;
+  padding: 2mm;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1542,7 +1894,22 @@ body.spread-mode .page {
 .wd-collage-frame img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
+}
+
+.wd-caption-row {
+  margin-top: 3mm;
+  margin-bottom: 5mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6mm;
+}
+
+.wd-caption-tag {
+  color: var(--rose-editorial);
+  font-weight: 600;
+  white-space: nowrap;
 }
 
 /* ==========================================================================
@@ -1550,11 +1917,12 @@ body.spread-mode .page {
    ========================================================================== */
 .md-layout {
   display: grid;
-  grid-template-columns: 114mm 1fr;
-  gap: 7mm;
+  grid-template-columns: 117mm 1fr;
+  gap: 7.5mm;
   flex: 1;
   min-height: 0;
   align-items: center;
+  padding: 6mm 0;
 }
 
 .md-poster-wrap {
@@ -1577,17 +1945,16 @@ body.spread-mode .page {
 .md-side {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: center;
+  gap: 6mm;
   padding: 2mm 0;
-  align-self: stretch;
-  max-height: 150mm;
-  margin: auto 0;
+  align-self: center;
 }
 
 .md-side h2 {
   font-family: var(--font-serif);
-  font-size: 31pt;
-  line-height: 1.02;
+  font-size: 26pt;
+  line-height: 1.06;
   color: #FFFFFF;
   font-weight: 400;
   margin-top: 2mm;
@@ -1603,51 +1970,16 @@ body.spread-mode .page {
   margin-top: 5mm;
 }
 
-.md-pull {
-  border-top: 1.5pt solid var(--armia-orange);
-  padding-top: 4mm;
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 16pt;
-  line-height: 1.24;
-  color: #FFFFFF;
-}
-
 .md-tags {
-  border-top: 0.5pt solid rgba(255, 255, 255, 0.2);
-  padding-top: 3mm;
+  margin-top: 2mm;
+  border-top: 1.5pt solid var(--armia-orange);
+  padding-top: 3.5mm;
   font-family: var(--font-display);
   font-size: 6.8pt;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.58);
+  color: rgba(255, 255, 255, 0.62);
   line-height: 1.7;
-}
-
-.md-bottom-note {
-  margin-top: 5mm;
-  background: var(--armia-orange);
-  color: #FFFFFF;
-  padding: 4.5mm 6mm;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8mm;
-}
-
-.md-bottom-note strong {
-  font-family: var(--font-serif);
-  font-size: 12.5pt;
-  font-weight: 500;
-  font-style: italic;
-}
-
-.md-bottom-note span {
-  font-family: var(--font-display);
-  font-size: 6.6pt;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  white-space: nowrap;
 }
 
 /* ==========================================================================
@@ -1655,7 +1987,7 @@ body.spread-mode .page {
    ========================================================================== */
 .sports-hero {
   margin: 0 calc(var(--margin-x) * -1);
-  height: 92mm;
+  height: 90mm;
   overflow: hidden;
   position: relative;
 }
@@ -1688,9 +2020,13 @@ body.spread-mode .page {
   align-items: start;
 }
 
+.sports-mid .body-copy {
+  margin-top: 3.5mm;
+}
+
 .sports-second-photo {
-  margin-top: 5.5mm;
-  height: 82mm;
+  margin-top: 6mm;
+  height: 84mm;
   overflow: hidden;
   position: relative;
 }
@@ -1700,6 +2036,11 @@ body.spread-mode .page {
   height: 100%;
   object-fit: cover;
   object-position: center 40%;
+}
+
+.sports-caption {
+  margin-top: 2.5mm;
+  margin-bottom: 5.5mm;
 }
 
 .sports-fact-card {
@@ -1726,10 +2067,24 @@ body.spread-mode .page {
 /* ==========================================================================
    PAGE 13 — FOOTBALL JERSEY DAY & OFFICE WELLNESS
    ========================================================================== */
+.fb-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 6mm;
+}
+
+.fb-header-deck {
+  max-width: 66mm;
+  text-align: right;
+  margin: 0;
+  padding-bottom: 1mm;
+}
+
 .fb-photo-wrap {
-  height: 118mm;
+  height: 125mm;
   overflow: hidden;
-  margin-top: 4mm;
+  margin-top: 4.5mm;
 }
 
 .fb-photo-wrap img {
@@ -1741,23 +2096,37 @@ body.spread-mode .page {
 
 .wellness-divider {
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: space-between;
+  gap: 8mm;
   border-top: 1.2pt solid var(--ink);
-  margin: 6.5mm 0 4.5mm;
-  padding-top: 3mm;
+  margin: 6.5mm 0 5mm;
+  padding-top: 5.5mm;
+}
+
+.wellness-divider .kicker {
+  margin-bottom: 1.5mm;
+}
+
+.wellness-subcopy {
+  max-width: 84mm;
+  text-align: right;
+  font-size: 7.8pt;
+  line-height: 1.48;
+  padding-bottom: 0.8mm;
 }
 
 .wellness-grid {
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: 5mm;
-  flex: 1;
-  min-height: 0;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5.5mm;
+  flex: 0 0 auto;
+  margin-bottom: 5.5mm;
 }
 
 .wellness-grid .photo-frame {
-  height: 62mm;
+  aspect-ratio: 16 / 9;
+  height: auto;
 }
 
 /* ==========================================================================
@@ -1766,7 +2135,7 @@ body.spread-mode .page {
 .cyber-grid {
   display: grid;
   grid-template-columns: 0.78fr 1.22fr;
-  gap: 7mm;
+  gap: 7.5mm;
   flex: 1;
   min-height: 0;
   align-items: center;
@@ -1775,9 +2144,22 @@ body.spread-mode .page {
 .cyber-left {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  align-self: stretch;
-  padding: 2mm 0;
+  justify-content: center;
+}
+
+.cyber-left .headline-lg {
+  font-size: 29pt;
+}
+
+.cyber-left .body-copy {
+  margin-top: 3.5mm;
+}
+
+.cyber-figure {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0;
 }
 
 .cyber-photo {
@@ -1804,7 +2186,7 @@ body.spread-mode .page {
   display: grid;
   grid-template-columns: 8mm 1fr;
   gap: 2.5mm;
-  padding: 3mm 0;
+  padding: 3.2mm 0;
   border-bottom: 0.5pt solid var(--rule-strong);
   align-items: baseline;
 }
@@ -1818,7 +2200,7 @@ body.spread-mode .page {
 
 .cyber-list .cl-text {
   font-family: var(--font-serif);
-  font-size: 11.5pt;
+  font-size: 11pt;
   color: var(--ink);
   line-height: 1.25;
 }
@@ -1832,28 +2214,37 @@ body.spread-mode .page {
   line-height: 1.38;
 }
 
+.cyber-bottom-band {
+  margin-top: 5mm;
+  margin-bottom: 6mm;
+}
+
 .cyber-clocks {
   background: var(--ink);
   color: #FFFFFF;
-  padding: 4.5mm 5mm;
-  margin-top: 5mm;
+  padding: 4.5mm 6mm;
+  display: grid;
+  grid-template-columns: 56mm 1fr;
+  gap: 6mm;
+  align-items: center;
 }
 
 .cyber-clocks-label {
   font-family: var(--font-display);
-  font-size: 6.4pt;
+  font-size: 6.6pt;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: #FF8E5B;
-  margin-bottom: 2.5mm;
+  margin-bottom: 0;
+  line-height: 1.45;
 }
 
 .cyber-clocks-row {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 3mm;
-  border-top: 0.5pt solid rgba(255, 255, 255, 0.2);
-  padding-top: 2.5mm;
+  gap: 4mm;
+  border-left: 0.5pt solid rgba(255, 255, 255, 0.22);
+  padding-left: 6mm;
 }
 
 .cyber-clocks-row div {
@@ -1877,21 +2268,25 @@ body.spread-mode .page {
 /* ==========================================================================
    PAGE 15 — CERTIFICATIONS & EDITION RECAP
    ========================================================================== */
+.page-standards .deck {
+  max-width: 146mm;
+}
+
 .cert-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 5.5mm;
-  margin-top: 7mm;
+  margin-top: 6.5mm;
 }
 
 .cert-card {
   border-top: 2.2pt solid var(--ink);
   background: var(--white);
-  padding: 6mm 5mm 5.5mm;
+  padding: 5.5mm 5mm;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 76mm;
+  min-height: 75mm;
 }
 
 .cert-card--accent {
@@ -1935,7 +2330,7 @@ body.spread-mode .page {
 }
 
 .recap-section {
-  margin-top: 9mm;
+  margin-top: 7.5mm;
   padding-top: 5.5mm;
   border-top: 1pt solid var(--ink);
 }
@@ -1943,7 +2338,7 @@ body.spread-mode .page {
 .recap-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 5mm 10mm;
+  gap: 4.5mm 10mm;
   margin-top: 4mm;
 }
 
@@ -1980,6 +2375,7 @@ body.spread-mode .page {
 
 .hq-band {
   margin-top: auto;
+  margin-bottom: 6mm;
   background: var(--paper-sand);
   padding: 5.5mm 6mm;
   display: flex;
@@ -2025,7 +2421,7 @@ body.spread-mode .page {
   bottom: 0;
   left: 0;
   right: 0;
-  height: 4mm;
+  height: var(--accent-bar-w);
   background: var(--armia-orange);
   z-index: 3;
 }
@@ -2051,7 +2447,7 @@ body.spread-mode .page {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 20mm 16mm 18mm;
+  padding: 18mm 16mm 18mm;
 }
 
 .back-top {
@@ -2069,7 +2465,7 @@ body.spread-mode .page {
 
 .back-center {
   max-width: 146mm;
-  margin-top: -12mm;
+  margin-top: -2mm;
 }
 
 .back-logo {

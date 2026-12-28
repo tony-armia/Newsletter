@@ -1029,3 +1029,699 @@
   align-items: baseline;
   margin-bottom: 3.5mm;
 }
+
+
+/* ==========================================================================
+   SUGGESTION 3 — COBALT SWISS ARCHITECTURAL (ROYAL BLUE + MONOCHROME)
+   Inspired by bold geometric Swiss-modernist editorial design.
+   ========================================================================== */
+
+:root {
+  --v3-cobalt: #333FA3;
+  --v3-cobalt-deep: #242E80;
+  --v3-cobalt-bright: #4352C4;
+  --v3-cobalt-soft: #EEF0FA;
+  --v3-charcoal: #1E2126;
+  --v3-ink: #15171B;
+  --v3-muted: #606675;
+  --v3-rule: rgba(21, 23, 27, 0.14);
+  --v3-rule-strong: rgba(21, 23, 27, 0.28);
+}
+
+/* ---------- Suggestion 3 · Page 01 (Front Cover) ---------- */
+
+.v3-cover {
+  background: var(--v3-charcoal);
+  position: relative;
+  overflow: hidden;
+  display: block;
+}
+
+.v3-cover-cobalt {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 102mm;
+  background: var(--v3-cobalt);
+  z-index: 2;
+}
+
+.v3-cover-topbar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 13mm 16mm 0;
+  position: relative;
+  z-index: 5;
+}
+
+.v3-cover-logo {
+  height: 9mm;
+  width: auto;
+  filter: brightness(0) invert(1);
+}
+
+.v3-cover-meta-row {
+  position: absolute;
+  top: 66mm;
+  right: 16mm;
+  display: flex;
+  gap: 10mm;
+  z-index: 6;
+  font-family: var(--font-sans);
+  font-size: 7.5pt;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+/* Signature oversized geometric title straddling the cobalt / monochrome horizon */
+.v3-cover-title-wrap {
+  position: absolute;
+  top: 61mm;
+  left: 16mm;
+  z-index: 6;
+}
+
+.v3-cover-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 56pt;
+  line-height: 0.96;
+  letter-spacing: -0.04em;
+  color: #FFFFFF;
+}
+
+.v3-cover-title span {
+  display: block;
+  margin-top: 2mm;
+  color: #FFFFFF;
+}
+
+/* Full-bleed monochrome architectural & team photograph below cobalt horizon */
+.v3-cover-photo-zone {
+  position: absolute;
+  top: 102mm;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  background: var(--v3-charcoal);
+  z-index: 1;
+}
+
+.v3-cover-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 54%;
+  filter: grayscale(100%) contrast(1.16) brightness(0.90);
+}
+
+/* Moody charcoal upper scrim for crisp overlapping title & publisher note */
+.v3-cover-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(22, 24, 29, 0.86) 0%,
+      rgba(22, 24, 29, 0.62) 26%,
+      rgba(22, 24, 29, 0.16) 54%,
+      rgba(22, 24, 29, 0.08) 78%,
+      rgba(16, 18, 22, 0.38) 100%
+    );
+  z-index: 2;
+}
+
+.v3-cover-left-note {
+  position: absolute;
+  top: 152mm;
+  left: 16mm;
+  max-width: 72mm;
+  z-index: 6;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.v3-cover-pub {
+  font-family: var(--font-sans);
+  font-size: 9pt;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 5mm;
+}
+
+.v3-cover-pub strong {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.v3-cover-blurb {
+  font-family: var(--font-sans);
+  font-size: 7.4pt;
+  line-height: 1.56;
+  color: rgba(255, 255, 255, 0.78);
+  border-top: 0.75pt solid rgba(255, 255, 255, 0.28);
+  padding-top: 3mm;
+}
+
+.v3-cover-tags {
+  margin-top: 3.5mm;
+  font-family: var(--font-display);
+  font-size: 6.4pt;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+/* Oversized Cobalt Year Numeral bleeding off the bottom-right edge */
+.v3-cover-year {
+  position: absolute;
+  right: -3mm;
+  bottom: -14.5mm;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 108pt;
+  line-height: 0.84;
+  letter-spacing: -0.05em;
+  color: var(--v3-cobalt-bright);
+  opacity: 0.94;
+  z-index: 6;
+  pointer-events: none;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Thin architectural left binding rule echoing crisp Swiss print craft */
+.v3-cover-edge-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 2.4mm;
+  background: var(--v3-cobalt-deep);
+  z-index: 7;
+}
+
+/* ---------- Suggestion 3 · Page 02 (Cobalt Pillar TOC) ---------- */
+
+.v3-page {
+  background: #FFFFFF;
+  color: var(--v3-ink);
+}
+
+.v3-toc-split {
+  display: grid;
+  grid-template-columns: 64mm 1fr;
+  height: 100%;
+  width: 100%;
+}
+
+.v3-toc-pillar {
+  background: var(--v3-cobalt);
+  color: #FFFFFF;
+  padding: 13mm 8mm 12mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.v3-pillar-logo {
+  height: 8.5mm;
+  width: auto;
+  filter: brightness(0) invert(1);
+  margin-bottom: 14mm;
+}
+
+.v3-pillar-kicker {
+  font-family: var(--font-display);
+  font-size: 6.8pt;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 2.5mm;
+}
+
+.v3-pillar-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 32pt;
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+  color: #FFFFFF;
+}
+
+.v3-pillar-rule {
+  width: 14mm;
+  height: 1.5pt;
+  background: #FFFFFF;
+  margin: 5mm 0 4.5mm;
+}
+
+.v3-pillar-lead {
+  font-family: var(--font-sans);
+  font-size: 8.2pt;
+  line-height: 1.58;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.v3-pillar-meta {
+  border-top: 0.6pt solid rgba(255, 255, 255, 0.28);
+  padding-top: 4.5mm;
+  position: relative;
+  z-index: 2;
+}
+
+.v3-pillar-meta dt {
+  font-family: var(--font-display);
+  font-size: 6pt;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+  margin-top: 3.4mm;
+}
+
+.v3-pillar-meta dt:first-child {
+  margin-top: 0;
+}
+
+.v3-pillar-meta dd {
+  font-size: 7.4pt;
+  line-height: 1.44;
+  color: #FFFFFF;
+  margin-top: 0.6mm;
+}
+
+.v3-pillar-bg-year {
+  position: absolute;
+  left: -4mm;
+  bottom: 34mm;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 76pt;
+  line-height: 0.85;
+  letter-spacing: -0.05em;
+  color: rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.v3-pillar-foot {
+  border-top: 0.6pt solid rgba(255, 255, 255, 0.28);
+  padding-top: 3mm;
+  font-family: var(--font-display);
+  font-size: 6.8pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  z-index: 2;
+}
+
+.v3-toc-right {
+  padding: 13mm 14mm 12mm 11mm;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.v3-running-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 2.8mm;
+  margin-bottom: 6mm;
+  border-bottom: 0.8pt solid var(--v3-ink);
+  font-family: var(--font-display);
+  font-size: 6.8pt;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--v3-muted);
+  flex-shrink: 0;
+}
+
+.v3-running-head .v3-rh-brand {
+  color: var(--v3-ink);
+}
+
+.v3-running-head .v3-rh-brand span {
+  color: var(--v3-cobalt);
+  margin: 0 4px;
+}
+
+.v3-toc-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 4.5mm;
+}
+
+.v3-toc-glabel {
+  font-family: var(--font-display);
+  font-size: 6.6pt;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--v3-cobalt);
+  padding-bottom: 1.4mm;
+  border-bottom: 1.2pt solid var(--v3-cobalt);
+  margin-bottom: 0.5mm;
+}
+
+.v3-toc-item {
+  display: grid;
+  grid-template-columns: 14mm 1fr;
+  gap: 2.5mm;
+  padding: 2mm 0;
+  border-bottom: 0.5pt solid var(--v3-rule);
+  align-items: baseline;
+}
+
+.v3-toc-item:last-child {
+  border-bottom: none;
+}
+
+.v3-toc-pg {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 10.5pt;
+  color: var(--v3-cobalt);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.v3-toc-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 10.2pt;
+  line-height: 1.18;
+  color: var(--v3-ink);
+  letter-spacing: -0.01em;
+}
+
+.v3-toc-desc {
+  font-family: var(--font-sans);
+  font-size: 7.3pt;
+  line-height: 1.38;
+  color: var(--v3-muted);
+  margin-top: 0.55mm;
+}
+
+.v3-toc-mono-strip {
+  margin-top: auto;
+  padding-top: 4.5mm;
+}
+
+.v3-mono-frame {
+  position: relative;
+  height: 41mm;
+  overflow: hidden;
+  background: var(--v3-charcoal);
+}
+
+.v3-mono-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  filter: grayscale(100%) contrast(1.12);
+}
+
+.v3-mono-tag {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background: var(--v3-cobalt);
+  color: #FFFFFF;
+  padding: 1.8mm 3.5mm;
+  font-family: var(--font-display);
+  font-size: 6.3pt;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.v3-mono-cap {
+  font-size: 7pt;
+  line-height: 1.4;
+  color: var(--v3-muted);
+  margin-top: 1.8mm;
+  display: flex;
+  justify-content: space-between;
+  gap: 4mm;
+}
+
+.v3-folio {
+  margin-top: 3.5mm;
+  padding-top: 2.5mm;
+  border-top: 0.5pt solid var(--v3-rule-strong);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-sans);
+  font-size: 6.9pt;
+  color: var(--v3-muted);
+  flex-shrink: 0;
+}
+
+.v3-folio-num {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 8.8pt;
+  color: var(--v3-cobalt);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Suggestion 3 · Page 03 (Cobalt Horizon + Monochrome Portrait) ---------- */
+
+.v3-leader-page {
+  background: #FFFFFF;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.v3-leader-band {
+  background: var(--v3-cobalt);
+  color: #FFFFFF;
+  padding: 12mm 15mm 9mm;
+  height: 92mm;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.v3-leader-band .v3-running-head {
+  border-bottom-color: rgba(255, 255, 255, 0.28);
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 6mm;
+}
+
+.v3-leader-band .v3-running-head .v3-rh-brand {
+  color: #FFFFFF;
+}
+
+.v3-leader-band .v3-running-head .v3-rh-brand span {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.v3-leader-kicker {
+  font-family: var(--font-display);
+  font-size: 7pt;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+  margin-bottom: 2.5mm;
+}
+
+.v3-leader-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 36pt;
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+  color: #FFFFFF;
+  max-width: 112mm;
+}
+
+.v3-leader-submeta {
+  margin-top: 5mm;
+  font-family: var(--font-sans);
+  font-size: 7.8pt;
+  color: rgba(255, 255, 255, 0.84);
+  display: flex;
+  align-items: center;
+  gap: 5mm;
+}
+
+.v3-leader-submeta strong {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+/* Monochrome Portrait overlapping cleanly across cobalt / white horizon */
+.v3-leader-portrait-float {
+  position: absolute;
+  top: 29mm;
+  right: 15mm;
+  width: 56mm;
+  z-index: 4;
+  background: #FFFFFF;
+  padding: 2mm;
+  border: 0.6pt solid var(--v3-rule);
+}
+
+.v3-leader-portrait-box {
+  width: 100%;
+  height: 66mm;
+  overflow: hidden;
+  background: var(--v3-charcoal);
+}
+
+.v3-leader-portrait-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 14%;
+  filter: grayscale(100%) contrast(1.12);
+}
+
+.v3-leader-portrait-cap {
+  padding-top: 2.2mm;
+}
+
+.v3-leader-portrait-cap strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 8.6pt;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--v3-ink);
+}
+
+.v3-leader-portrait-cap span {
+  display: block;
+  font-size: 6.9pt;
+  color: var(--v3-cobalt);
+  font-weight: 500;
+  margin-top: 0.4mm;
+}
+
+.v3-leader-body {
+  flex: 1;
+  padding: 10mm 15mm 12mm;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.v3-leader-quote {
+  max-width: 114mm;
+  border-left: 2.5pt solid var(--v3-cobalt);
+  padding: 1mm 0 1mm 5mm;
+  margin-bottom: 11mm;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 13pt;
+  line-height: 1.32;
+  letter-spacing: -0.015em;
+  color: var(--v3-ink);
+}
+
+.v3-letter-cols {
+  column-count: 2;
+  column-gap: 10mm;
+  column-rule: 0.5pt solid var(--v3-rule);
+  font-family: var(--font-sans);
+  font-size: 9.05pt;
+  line-height: 1.66;
+  color: #262A33;
+}
+
+.v3-letter-cols p + p {
+  margin-top: 3mm;
+}
+
+.v3-dropcap::first-letter {
+  font-family: var(--font-display);
+  font-size: 35pt;
+  font-weight: 700;
+  line-height: 0.78;
+  float: left;
+  padding-right: 2.2mm;
+  padding-top: 0.8mm;
+  color: var(--v3-cobalt);
+}
+
+.v3-leader-sign-row {
+  margin-top: auto;
+  padding-top: 4.5mm;
+  border-top: 1pt solid var(--v3-ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3.5mm;
+}
+
+.v3-sign-name {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15pt;
+  letter-spacing: -0.02em;
+  color: var(--v3-ink);
+  line-height: 1;
+}
+
+.v3-sign-role {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 6.7pt;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--v3-muted);
+  margin-top: 1.4mm;
+}
+
+.v3-sign-pillars {
+  font-family: var(--font-display);
+  font-size: 7.4pt;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--v3-cobalt);
+}
+
+.v3-sign-pillars span {
+  margin: 0 3mm;
+  color: var(--v3-muted);
+  font-weight: 400;
+}
+
+.v3-leader-bg-num {
+  position: absolute;
+  right: 12mm;
+  bottom: 20mm;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 68pt;
+  line-height: 0.85;
+  color: var(--v3-cobalt-soft);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.v3-leader-body > * {
+  position: relative;
+  z-index: 2;
+}
